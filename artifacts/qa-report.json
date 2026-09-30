@@ -1,0 +1,1132 @@
+{
+  "checks": [
+    {
+      "name": "Deployed API creates a real address",
+      "pass": true
+    },
+    {
+      "name": "Backend mailbox lifetime is 24 hours",
+      "pass": true
+    },
+    {
+      "name": "Copy writes the generated address to clipboard",
+      "pass": true
+    },
+    {
+      "name": "Copy gives visible success feedback",
+      "pass": true
+    },
+    {
+      "name": "Manual refresh succeeds against deployed API",
+      "pass": true
+    },
+    {
+      "name": "Background polling continues every five seconds",
+      "pass": true,
+      "details": {
+        "requests": 2
+      }
+    },
+    {
+      "name": "New address replaces the current address",
+      "pass": true
+    },
+    {
+      "name": "Custom address dialog opens and focuses inside",
+      "pass": true
+    },
+    {
+      "name": "Escape closes dialog and restores focus",
+      "pass": true
+    },
+    {
+      "name": "QR dialog renders",
+      "pass": true
+    },
+    {
+      "name": "FAQ works with native accessible disclosure",
+      "pass": true
+    },
+    {
+      "name": "Analytics event: generate_email",
+      "pass": true
+    },
+    {
+      "name": "Analytics event: copy_email",
+      "pass": true
+    },
+    {
+      "name": "Analytics event: refresh_inbox",
+      "pass": true
+    },
+    {
+      "name": "Analytics event: create_new_address",
+      "pass": true
+    },
+    {
+      "name": "Analytics event: faq_open",
+      "pass": true
+    },
+    {
+      "name": "Analytics excludes email content and addresses",
+      "pass": true
+    },
+    {
+      "name": "No overflow and usable copy target at 320px",
+      "pass": true
+    },
+    {
+      "name": "No overflow and usable copy target at 375px",
+      "pass": true
+    },
+    {
+      "name": "No overflow and usable copy target at 390px",
+      "pass": true
+    },
+    {
+      "name": "Mobile navigation opens",
+      "pass": true
+    },
+    {
+      "name": "Mobile navigation closes on Escape",
+      "pass": true
+    },
+    {
+      "name": "No overflow and usable copy target at 430px",
+      "pass": true
+    },
+    {
+      "name": "No overflow and usable copy target at 768px",
+      "pass": true
+    },
+    {
+      "name": "No overflow and usable copy target at 1024px",
+      "pass": true
+    },
+    {
+      "name": "No overflow and usable copy target at 1440px",
+      "pass": true
+    },
+    {
+      "name": "No browser JavaScript exceptions",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Sitemap contains only canonical public routes",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /about",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /about",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /contact",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /contact",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /faq",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /faq",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /how-it-works",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /how-it-works",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /privacy",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /privacy",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /terms",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /terms",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /cookies",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /cookies",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/what-is-temporary-email",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/what-is-temporary-email",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/how-temporary-email-works",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/how-temporary-email-works",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/protect-inbox-from-spam",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/protect-inbox-from-spam",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/temporary-email-vs-permanent-email",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/temporary-email-vs-permanent-email",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/email-privacy-in-2026",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/email-privacy-in-2026",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/best-temporary-email-services",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/best-temporary-email-services",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/temporary-email-for-otp",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/temporary-email-for-otp",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/temporary-email-for-shopping",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/temporary-email-for-shopping",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/temporary-email-for-testing",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/temporary-email-for-testing",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/are-temporary-email-addresses-safe",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/are-temporary-email-addresses-safe",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/disposable-email-data-breach",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/disposable-email-data-breach",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/temporary-email-for-software-demos",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/temporary-email-for-software-demos",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/avoid-email-spam-ebooks",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/avoid-email-spam-ebooks",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/web-scraping-email-spam",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/web-scraping-email-spam",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/temporary-email-for-gaming",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/temporary-email-for-gaming",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/email-headers-temporary-email",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/email-headers-temporary-email",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/temporary-email-vs-email-alias",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/temporary-email-vs-email-alias",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/temporary-email-public-wifi",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/temporary-email-public-wifi",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/psychology-of-email-spam",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/psychology-of-email-spam",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/temporary-email-qa-automation",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/temporary-email-qa-automation",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/temporary-email-for-chatgpt",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/temporary-email-for-chatgpt",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/temporary-email-for-claude-ai",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/temporary-email-for-claude-ai",
+      "pass": true
+    },
+    {
+      "name": "Public metadata and H1: /blog/temporary-email-for-ai-tools",
+      "pass": true
+    },
+    {
+      "name": "JSON-LD parseable: /blog/temporary-email-for-ai-tools",
+      "pass": true
+    },
+    {
+      "name": "Private HTML noindex: /admin",
+      "pass": true
+    },
+    {
+      "name": "Private HTML noindex: /dashboard",
+      "pass": true
+    },
+    {
+      "name": "Proxied API sends noindex",
+      "pass": false
+    },
+    {
+      "name": "Public pages and assets are crawlable",
+      "pass": true
+    },
+    {
+      "name": "Unknown URL returns 404",
+      "pass": true
+    },
+    {
+      "name": "Single canonical redirect: /privacy-policy",
+      "pass": true
+    },
+    {
+      "name": "Single canonical redirect: /cookie-policy",
+      "pass": true
+    },
+    {
+      "name": "Single canonical redirect: /about/",
+      "pass": true
+    },
+    {
+      "name": "Polling renders an incoming message (fixture)",
+      "pass": true
+    },
+    {
+      "name": "Message viewer displays incoming HTML (fixture)",
+      "pass": true
+    },
+    {
+      "name": "Message viewer fits mobile",
+      "pass": true
+    },
+    {
+      "name": "Receive event is not duplicated by polling",
+      "pass": true,
+      "details": {
+        "count": 1
+      }
+    },
+    {
+      "name": "Custom address submission preserves API flow (fixture)",
+      "pass": true
+    },
+    {
+      "name": "Delete creates a replacement inbox (fixture)",
+      "pass": true
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "title": "Temp Mail - Free Temporary & Disposable Email | TempMail Nova",
+      "description": "Create a free temporary email address in seconds. Receive verification emails without exposing your personal inbox. No signup required.",
+      "canonical": "https://tempmailnova.com/",
+      "h1": 1,
+      "og": "https://tempmailnova.com",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "WebApplication"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "title": "About TempMail Nova",
+      "description": "What TempMail Nova is for, how the service works, the limits we are open about, how our guides are edited, and how to contact us.",
+      "canonical": "https://tempmailnova.com/about",
+      "h1": 1,
+      "og": "https://tempmailnova.com/about",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "title": "Contact & Support | TempMail Nova",
+      "description": "Contact the TempMail Nova team with questions, feedback, or help using your temporary email inbox.",
+      "canonical": "https://tempmailnova.com/contact",
+      "h1": 1,
+      "og": "https://tempmailnova.com/contact",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/faq",
+      "status": 200,
+      "title": "Temporary Email FAQ | TempMail Nova",
+      "description": "Answers about free disposable email, verification codes, 24-hour mailbox expiry, mobile access, and the privacy limits of a temporary inbox.",
+      "canonical": "https://tempmailnova.com/faq",
+      "h1": 1,
+      "og": "https://tempmailnova.com/faq",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/how-it-works",
+      "status": 200,
+      "title": "How TempMail Nova Works",
+      "description": "How to get a temporary email address, copy it, receive messages and what happens when the 24-hour mailbox expires, plus the technical details for the curious.",
+      "canonical": "https://tempmailnova.com/how-it-works",
+      "h1": 1,
+      "og": "https://tempmailnova.com/how-it-works",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/privacy",
+      "status": 200,
+      "title": "Privacy Policy | TempMail Nova",
+      "description": "What TempMail Nova collects when you use a temporary inbox or contact us, how long mailbox data is kept, which third parties are involved, and your choices.",
+      "canonical": "https://tempmailnova.com/privacy",
+      "h1": 1,
+      "og": "https://tempmailnova.com/privacy",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/terms",
+      "status": 200,
+      "title": "Terms of Service | TempMail Nova",
+      "description": "The terms for using TempMail Nova temporary inboxes: what the service provides, acceptable use, mailbox expiry, and the limits of our responsibility.",
+      "canonical": "https://tempmailnova.com/terms",
+      "h1": 1,
+      "og": "https://tempmailnova.com/terms",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/cookies",
+      "status": 200,
+      "title": "Cookie Policy | TempMail Nova",
+      "description": "Which cookies and browser storage TempMail Nova uses, what each is for, and how to remove or block them.",
+      "canonical": "https://tempmailnova.com/cookies",
+      "h1": 1,
+      "og": "https://tempmailnova.com/cookies",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog",
+      "status": 200,
+      "title": "Temporary Email & Privacy Guides | TempMail Nova",
+      "description": "Plain-English guides to temporary email: how it works, when it is safe to use, verification codes, protecting your inbox from spam, and testing your own emails.",
+      "canonical": "https://tempmailnova.com/blog",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/what-is-temporary-email",
+      "status": 200,
+      "title": "What Is Temporary Email? Uses, Risks & How It Works",
+      "description": "Temporary email is a free, short-lived inbox for one-time messages. See what it is good for, its real privacy limits, and when to use your own address.",
+      "canonical": "https://tempmailnova.com/blog/what-is-temporary-email",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/what-is-temporary-email",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/how-temporary-email-works",
+      "status": 200,
+      "title": "How Does Temporary Email Work? A Step-by-Step Guide",
+      "description": "How a temporary email inbox really works: MX lookup, SMTP delivery, HTML cleaning, 24-hour expiry and live updates, explained in plain English.",
+      "canonical": "https://tempmailnova.com/blog/how-temporary-email-works",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/how-temporary-email-works",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/protect-inbox-from-spam",
+      "status": 200,
+      "title": "How to Stop Email Spam: 9 Habits That Actually Work",
+      "description": "Stop spam before it reaches your main inbox. Nine practical habits: separate addresses, aliases, safe unsubscribing, smarter filters and account security.",
+      "canonical": "https://tempmailnova.com/blog/protect-inbox-from-spam",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/protect-inbox-from-spam",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/temporary-email-vs-permanent-email",
+      "status": 200,
+      "title": "Temporary Email vs Permanent Email: Which to Use When",
+      "description": "Temporary email or your real address? One simple question, a side-by-side comparison and real examples help you pick the right inbox every time.",
+      "canonical": "https://tempmailnova.com/blog/temporary-email-vs-permanent-email",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/temporary-email-vs-permanent-email",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/email-privacy-in-2026",
+      "status": 200,
+      "title": "Email Privacy in 2026: What Your Address Reveals",
+      "description": "Your email address links your accounts, purchases and data across sites. How email tracking and list sharing work in 2026, and practical ways to share less.",
+      "canonical": "https://tempmailnova.com/blog/email-privacy-in-2026",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/email-privacy-in-2026",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/best-temporary-email-services",
+      "status": 200,
+      "title": "Best Temporary Email Services: 8 Things to Check First",
+      "description": "Looking for the best temporary email service? Compare what matters: mailbox lifetime, inbox privacy, attachments, honest claims, ads and clear policies.",
+      "canonical": "https://tempmailnova.com/blog/best-temporary-email-services",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/best-temporary-email-services",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/temporary-email-for-otp",
+      "status": 200,
+      "title": "Temporary Email for OTP Codes: Tips & Troubleshooting",
+      "description": "Can a temporary email receive OTP and verification codes? Yes, if the site sends to it. When to use one, when not to, and five fixes when codes don't arrive.",
+      "canonical": "https://tempmailnova.com/blog/temporary-email-for-otp",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/temporary-email-for-otp",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/temporary-email-for-shopping",
+      "status": 200,
+      "title": "Temporary Email for Online Shopping: Get Codes, Skip Spam",
+      "description": "Use a temporary email to grab sign-up discount codes without the marketing emails, and learn why orders, deliveries and returns need a real address.",
+      "canonical": "https://tempmailnova.com/blog/temporary-email-for-shopping",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/temporary-email-for-shopping",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/temporary-email-for-testing",
+      "status": 200,
+      "title": "Temporary Email for Testing: QA Guide for Developers",
+      "description": "Test signup, verification and password-reset emails with a temporary inbox. What to check in each message, safe test rules, and when a mail catcher is better.",
+      "canonical": "https://tempmailnova.com/blog/temporary-email-for-testing",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/temporary-email-for-testing",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/are-temporary-email-addresses-safe",
+      "status": 200,
+      "title": "Is Temporary Email Safe? Real Risks and How to Stay Safe",
+      "description": "Is temp mail safe to use? What a temporary email address protects, the real risks (public inboxes, lost accounts, tracking) and simple rules to stay safe.",
+      "canonical": "https://tempmailnova.com/blog/are-temporary-email-addresses-safe",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/are-temporary-email-addresses-safe",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/disposable-email-data-breach",
+      "status": 200,
+      "title": "Can Disposable Email Protect You From Data Breaches?",
+      "description": "What a disposable or separate email address really protects when a website is breached, what it cannot, and what to do if your email shows up in a leak.",
+      "canonical": "https://tempmailnova.com/blog/disposable-email-data-breach",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/disposable-email-data-breach",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/temporary-email-for-software-demos",
+      "status": 200,
+      "title": "Temporary Email for SaaS Demos: Try First, Talk Later",
+      "description": "Watch a SaaS demo or product tour before joining a sales sequence. When a temporary email is reasonable, and when to switch to your work address instead.",
+      "canonical": "https://tempmailnova.com/blog/temporary-email-for-software-demos",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/temporary-email-for-software-demos",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/avoid-email-spam-ebooks",
+      "status": 200,
+      "title": "How to Download Free Ebooks Without Email Spam",
+      "description": "Get gated ebooks, templates and PDFs without joining another mailing list. A step-by-step temporary email method, plus tips for downloading files safely.",
+      "canonical": "https://tempmailnova.com/blog/avoid-email-spam-ebooks",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/avoid-email-spam-ebooks",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/web-scraping-email-spam",
+      "status": 200,
+      "title": "Web Scraping and Email Spam: How to Protect Your Address",
+      "description": "Bots scrape email addresses from websites, forums and code to build spam lists. How email harvesting works and safer ways to share your contact details.",
+      "canonical": "https://tempmailnova.com/blog/web-scraping-email-spam",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/web-scraping-email-spam",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/temporary-email-for-gaming",
+      "status": 200,
+      "title": "Temporary Email for Gaming: When It Is Safe and When Not",
+      "description": "Should you use a temporary email for gaming? Fine for fan forums and newsletters, risky for game accounts with purchases, progress or friends. Here is why.",
+      "canonical": "https://tempmailnova.com/blog/temporary-email-for-gaming",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/temporary-email-for-gaming",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/email-headers-temporary-email",
+      "status": 200,
+      "title": "How to Read Email Headers: SPF, DKIM & DMARC Explained",
+      "description": "Learn to read email headers: which fields matter, how to follow Received lines, check SPF, DKIM and DMARC results, and spot phishing or delivery problems.",
+      "canonical": "https://tempmailnova.com/blog/email-headers-temporary-email",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/email-headers-temporary-email",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/temporary-email-vs-email-alias",
+      "status": 200,
+      "title": "Temporary Email vs Email Alias: Which One Do You Need?",
+      "description": "Temporary email or an email alias? Both hide your real address, but they suit different jobs. Compare lifetime, privacy, forwarding and replies.",
+      "canonical": "https://tempmailnova.com/blog/temporary-email-vs-email-alias",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/temporary-email-vs-email-alias",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/temporary-email-public-wifi",
+      "status": 200,
+      "title": "Temporary Email for Public Wi-Fi: Safe Sign-In Tips",
+      "description": "Airport, hotel or café Wi-Fi asking for your email? When a temporary email works on sign-in pages, when it will not, and simple public Wi-Fi safety tips.",
+      "canonical": "https://tempmailnova.com/blog/temporary-email-public-wifi",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/temporary-email-public-wifi",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/psychology-of-email-spam",
+      "status": 200,
+      "title": "The Psychology of Email Spam: Why We Keep Opening It",
+      "description": "Countdown timers, fake urgency and personal subject lines are built to get opens. The psychology behind spam and marketing email, and how to cut the noise.",
+      "canonical": "https://tempmailnova.com/blog/psychology-of-email-spam",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/psychology-of-email-spam",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/temporary-email-qa-automation",
+      "status": 200,
+      "title": "Email Testing in CI: Playwright, Cypress & Temp Inboxes",
+      "description": "How to test signup and verification emails in Playwright, Cypress and CI: why public temp inboxes are flaky, and a reliable mail-catcher pattern with code.",
+      "canonical": "https://tempmailnova.com/blog/temporary-email-qa-automation",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/temporary-email-qa-automation",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/temporary-email-for-chatgpt",
+      "status": 200,
+      "title": "Can You Use a Temporary Email for ChatGPT? Read This First",
+      "description": "Thinking of signing up for ChatGPT with a temporary email? Why it can cost you your chats and account access, what OpenAI's terms say, and better options.",
+      "canonical": "https://tempmailnova.com/blog/temporary-email-for-chatgpt",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/temporary-email-for-chatgpt",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/temporary-email-for-claude-ai",
+      "status": 200,
+      "title": "Temporary Email for Claude AI? Which Email to Use Instead",
+      "description": "Signing up for Claude? Why a temporary email is a poor fit, what Anthropic's terms say, and what happens if you use a work email address.",
+      "canonical": "https://tempmailnova.com/blog/temporary-email-for-claude-ai",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/temporary-email-for-claude-ai",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    },
+    {
+      "path": "/blog/temporary-email-for-ai-tools",
+      "status": 200,
+      "title": "Temporary Email for AI Tools: Try New Apps Safely",
+      "description": "Want to test a new AI image or writing tool without handing over your main email? When a temporary email is fine, what not to upload, and when to switch.",
+      "canonical": "https://tempmailnova.com/blog/temporary-email-for-ai-tools",
+      "h1": 1,
+      "og": "https://tempmailnova.com/blog/temporary-email-for-ai-tools",
+      "ogImage": "https://tempmailnova.com/og-image.png",
+      "twitter": "summary_large_image",
+      "robots": "index, follow",
+      "schemas": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "missingAlt": 0
+    }
+  ],
+  "widths": [
+    {
+      "width": 320,
+      "viewport": 320,
+      "content": 320,
+      "copyHeight": 44,
+      "h1": 1
+    },
+    {
+      "width": 375,
+      "viewport": 375,
+      "content": 375,
+      "copyHeight": 44,
+      "h1": 1
+    },
+    {
+      "width": 390,
+      "viewport": 390,
+      "content": 390,
+      "copyHeight": 44,
+      "h1": 1
+    },
+    {
+      "width": 430,
+      "viewport": 430,
+      "content": 430,
+      "copyHeight": 44,
+      "h1": 1
+    },
+    {
+      "width": 768,
+      "viewport": 768,
+      "content": 768,
+      "copyHeight": 44,
+      "h1": 1
+    },
+    {
+      "width": 1024,
+      "viewport": 1024,
+      "content": 1024,
+      "copyHeight": 44,
+      "h1": 1
+    },
+    {
+      "width": 1440,
+      "viewport": 1440,
+      "content": 1440,
+      "copyHeight": 44,
+      "h1": 1
+    }
+  ],
+  "errors": [
+    "Proxied API sends noindex"
+  ],
+  "limitations": [
+    "Lab timings are not field Core Web Vitals.",
+    "Inbound delivery is tested with a local API fixture; no external SMTP message is sent.",
+    "Local source changes have not been deployed to production."
+  ],
+  "analytics": [
+    {
+      "name": "generate_email",
+      "params": {
+        "source": "automatic"
+      }
+    },
+    {
+      "name": "copy_email",
+      "params": {}
+    },
+    {
+      "name": "refresh_inbox",
+      "params": {}
+    },
+    {
+      "name": "generate_email",
+      "params": {
+        "source": "new_address"
+      }
+    },
+    {
+      "name": "create_new_address",
+      "params": {}
+    },
+    {
+      "name": "faq_open",
+      "params": {
+        "faq_index": 1
+      }
+    }
+  ],
+  "lab": {
+    "lcp": 508,
+    "cls": 0.00026337280273437496
+  },
+  "robots": "User-Agent: *\nAllow: /\nDisallow: /api/\nDisallow: /socket.io/\n\nSitemap: https://tempmailnova.com/sitemap.xml\n"
+}

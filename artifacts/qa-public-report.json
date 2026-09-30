@@ -1,0 +1,4338 @@
+{
+  "checks": [
+    {
+      "name": "Sitemap lists 9 static pages and 23 guides",
+      "pass": true,
+      "details": 32
+    },
+    {
+      "name": "Sitemap lastmod values are real hand-set dates, not build time",
+      "pass": true,
+      "details": [
+        "2026-09-30"
+      ]
+    },
+    {
+      "name": "/: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/"
+    },
+    {
+      "name": "/: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com"
+    },
+    {
+      "name": "/: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/: description 70-170 chars",
+      "pass": true,
+      "details": 135
+    },
+    {
+      "name": "/: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "WebApplication"
+      ]
+    },
+    {
+      "name": "/: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/about: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/about: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/about"
+    },
+    {
+      "name": "/about: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/about"
+    },
+    {
+      "name": "/about: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/about: description 70-170 chars",
+      "pass": true,
+      "details": 129
+    },
+    {
+      "name": "/about: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/about: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/about: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/contact: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/contact: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/contact"
+    },
+    {
+      "name": "/contact: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/contact"
+    },
+    {
+      "name": "/contact: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/contact: description 70-170 chars",
+      "pass": true,
+      "details": 98
+    },
+    {
+      "name": "/contact: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/contact: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/contact: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/faq: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/faq: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/faq"
+    },
+    {
+      "name": "/faq: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/faq"
+    },
+    {
+      "name": "/faq: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/faq: description 70-170 chars",
+      "pass": true,
+      "details": 140
+    },
+    {
+      "name": "/faq: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/faq: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/faq: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/how-it-works: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/how-it-works: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/how-it-works"
+    },
+    {
+      "name": "/how-it-works: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/how-it-works"
+    },
+    {
+      "name": "/how-it-works: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/how-it-works: description 70-170 chars",
+      "pass": true,
+      "details": 158
+    },
+    {
+      "name": "/how-it-works: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/how-it-works: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/how-it-works: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/privacy: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/privacy: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/privacy"
+    },
+    {
+      "name": "/privacy: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/privacy"
+    },
+    {
+      "name": "/privacy: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/privacy: description 70-170 chars",
+      "pass": true,
+      "details": 156
+    },
+    {
+      "name": "/privacy: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/privacy: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/privacy: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/terms: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/terms: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/terms"
+    },
+    {
+      "name": "/terms: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/terms"
+    },
+    {
+      "name": "/terms: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/terms: description 70-170 chars",
+      "pass": true,
+      "details": 149
+    },
+    {
+      "name": "/terms: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/terms: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/terms: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/cookies: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/cookies: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/cookies"
+    },
+    {
+      "name": "/cookies: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/cookies"
+    },
+    {
+      "name": "/cookies: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/cookies: description 70-170 chars",
+      "pass": true,
+      "details": 104
+    },
+    {
+      "name": "/cookies: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/cookies: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/cookies: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog"
+    },
+    {
+      "name": "/blog: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog"
+    },
+    {
+      "name": "/blog: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog: description 70-170 chars",
+      "pass": true,
+      "details": 160
+    },
+    {
+      "name": "/blog: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/what-is-temporary-email: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/what-is-temporary-email: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/what-is-temporary-email"
+    },
+    {
+      "name": "/blog/what-is-temporary-email: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/what-is-temporary-email"
+    },
+    {
+      "name": "/blog/what-is-temporary-email: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/what-is-temporary-email: description 70-170 chars",
+      "pass": true,
+      "details": 151
+    },
+    {
+      "name": "/blog/what-is-temporary-email: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/what-is-temporary-email: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/what-is-temporary-email: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/what-is-temporary-email: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/how-temporary-email-works: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/how-temporary-email-works: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/how-temporary-email-works: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/how-temporary-email-works"
+    },
+    {
+      "name": "/blog/how-temporary-email-works: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/how-temporary-email-works"
+    },
+    {
+      "name": "/blog/how-temporary-email-works: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/how-temporary-email-works: description 70-170 chars",
+      "pass": true,
+      "details": 143
+    },
+    {
+      "name": "/blog/how-temporary-email-works: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/how-temporary-email-works: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/how-temporary-email-works: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/how-temporary-email-works: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/protect-inbox-from-spam: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/protect-inbox-from-spam: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/protect-inbox-from-spam: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/protect-inbox-from-spam"
+    },
+    {
+      "name": "/blog/protect-inbox-from-spam: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/protect-inbox-from-spam"
+    },
+    {
+      "name": "/blog/protect-inbox-from-spam: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/protect-inbox-from-spam: description 70-170 chars",
+      "pass": true,
+      "details": 154
+    },
+    {
+      "name": "/blog/protect-inbox-from-spam: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/protect-inbox-from-spam: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/protect-inbox-from-spam: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/protect-inbox-from-spam: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/protect-inbox-from-spam: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/temporary-email-vs-permanent-email: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/temporary-email-vs-permanent-email: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/temporary-email-vs-permanent-email: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-vs-permanent-email"
+    },
+    {
+      "name": "/blog/temporary-email-vs-permanent-email: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-vs-permanent-email"
+    },
+    {
+      "name": "/blog/temporary-email-vs-permanent-email: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/temporary-email-vs-permanent-email: description 70-170 chars",
+      "pass": true,
+      "details": 144
+    },
+    {
+      "name": "/blog/temporary-email-vs-permanent-email: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-vs-permanent-email: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/temporary-email-vs-permanent-email: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-vs-permanent-email: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-vs-permanent-email: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/email-privacy-in-2026: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/email-privacy-in-2026: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/email-privacy-in-2026: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/email-privacy-in-2026"
+    },
+    {
+      "name": "/blog/email-privacy-in-2026: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/email-privacy-in-2026"
+    },
+    {
+      "name": "/blog/email-privacy-in-2026: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/email-privacy-in-2026: description 70-170 chars",
+      "pass": true,
+      "details": 156
+    },
+    {
+      "name": "/blog/email-privacy-in-2026: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/email-privacy-in-2026: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/email-privacy-in-2026: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-privacy-in-2026: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/email-privacy-in-2026: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/best-temporary-email-services: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/best-temporary-email-services: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/best-temporary-email-services: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/best-temporary-email-services"
+    },
+    {
+      "name": "/blog/best-temporary-email-services: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/best-temporary-email-services"
+    },
+    {
+      "name": "/blog/best-temporary-email-services: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/best-temporary-email-services: description 70-170 chars",
+      "pass": true,
+      "details": 152
+    },
+    {
+      "name": "/blog/best-temporary-email-services: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/best-temporary-email-services: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/best-temporary-email-services: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/best-temporary-email-services: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/best-temporary-email-services: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/temporary-email-for-otp: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/temporary-email-for-otp: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/temporary-email-for-otp: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-otp"
+    },
+    {
+      "name": "/blog/temporary-email-for-otp: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-otp"
+    },
+    {
+      "name": "/blog/temporary-email-for-otp: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/temporary-email-for-otp: description 70-170 chars",
+      "pass": true,
+      "details": 157
+    },
+    {
+      "name": "/blog/temporary-email-for-otp: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-otp: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/temporary-email-for-otp: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-for-otp: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-otp: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/temporary-email-for-shopping: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/temporary-email-for-shopping: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/temporary-email-for-shopping: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-shopping"
+    },
+    {
+      "name": "/blog/temporary-email-for-shopping: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-shopping"
+    },
+    {
+      "name": "/blog/temporary-email-for-shopping: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/temporary-email-for-shopping: description 70-170 chars",
+      "pass": true,
+      "details": 148
+    },
+    {
+      "name": "/blog/temporary-email-for-shopping: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-shopping: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/temporary-email-for-shopping: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-for-shopping: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-shopping: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/temporary-email-for-testing: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/temporary-email-for-testing: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/temporary-email-for-testing: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-testing"
+    },
+    {
+      "name": "/blog/temporary-email-for-testing: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-testing"
+    },
+    {
+      "name": "/blog/temporary-email-for-testing: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/temporary-email-for-testing: description 70-170 chars",
+      "pass": true,
+      "details": 158
+    },
+    {
+      "name": "/blog/temporary-email-for-testing: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-testing: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/temporary-email-for-testing: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-for-testing: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-testing: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/are-temporary-email-addresses-safe: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/are-temporary-email-addresses-safe: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/are-temporary-email-addresses-safe: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/are-temporary-email-addresses-safe"
+    },
+    {
+      "name": "/blog/are-temporary-email-addresses-safe: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/are-temporary-email-addresses-safe"
+    },
+    {
+      "name": "/blog/are-temporary-email-addresses-safe: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/are-temporary-email-addresses-safe: description 70-170 chars",
+      "pass": true,
+      "details": 154
+    },
+    {
+      "name": "/blog/are-temporary-email-addresses-safe: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/are-temporary-email-addresses-safe: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/are-temporary-email-addresses-safe: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/are-temporary-email-addresses-safe: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/are-temporary-email-addresses-safe: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/disposable-email-data-breach: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/disposable-email-data-breach: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/disposable-email-data-breach: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/disposable-email-data-breach"
+    },
+    {
+      "name": "/blog/disposable-email-data-breach: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/disposable-email-data-breach"
+    },
+    {
+      "name": "/blog/disposable-email-data-breach: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/disposable-email-data-breach: description 70-170 chars",
+      "pass": true,
+      "details": 152
+    },
+    {
+      "name": "/blog/disposable-email-data-breach: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/disposable-email-data-breach: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/disposable-email-data-breach: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/disposable-email-data-breach: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/disposable-email-data-breach: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/temporary-email-for-software-demos: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/temporary-email-for-software-demos: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/temporary-email-for-software-demos: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-software-demos"
+    },
+    {
+      "name": "/blog/temporary-email-for-software-demos: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-software-demos"
+    },
+    {
+      "name": "/blog/temporary-email-for-software-demos: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/temporary-email-for-software-demos: description 70-170 chars",
+      "pass": true,
+      "details": 153
+    },
+    {
+      "name": "/blog/temporary-email-for-software-demos: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-software-demos: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/temporary-email-for-software-demos: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-for-software-demos: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-software-demos: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/avoid-email-spam-ebooks: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/avoid-email-spam-ebooks: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/avoid-email-spam-ebooks: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/avoid-email-spam-ebooks"
+    },
+    {
+      "name": "/blog/avoid-email-spam-ebooks: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/avoid-email-spam-ebooks"
+    },
+    {
+      "name": "/blog/avoid-email-spam-ebooks: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/avoid-email-spam-ebooks: description 70-170 chars",
+      "pass": true,
+      "details": 153
+    },
+    {
+      "name": "/blog/avoid-email-spam-ebooks: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/avoid-email-spam-ebooks: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/avoid-email-spam-ebooks: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/avoid-email-spam-ebooks: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/avoid-email-spam-ebooks: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/web-scraping-email-spam: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/web-scraping-email-spam: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/web-scraping-email-spam: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/web-scraping-email-spam"
+    },
+    {
+      "name": "/blog/web-scraping-email-spam: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/web-scraping-email-spam"
+    },
+    {
+      "name": "/blog/web-scraping-email-spam: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/web-scraping-email-spam: description 70-170 chars",
+      "pass": true,
+      "details": 152
+    },
+    {
+      "name": "/blog/web-scraping-email-spam: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/web-scraping-email-spam: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/web-scraping-email-spam: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/web-scraping-email-spam: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/web-scraping-email-spam: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/temporary-email-for-gaming: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/temporary-email-for-gaming: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/temporary-email-for-gaming: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-gaming"
+    },
+    {
+      "name": "/blog/temporary-email-for-gaming: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-gaming"
+    },
+    {
+      "name": "/blog/temporary-email-for-gaming: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/temporary-email-for-gaming: description 70-170 chars",
+      "pass": true,
+      "details": 155
+    },
+    {
+      "name": "/blog/temporary-email-for-gaming: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-gaming: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/temporary-email-for-gaming: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-for-gaming: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-gaming: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/email-headers-temporary-email: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/email-headers-temporary-email: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/email-headers-temporary-email: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/email-headers-temporary-email"
+    },
+    {
+      "name": "/blog/email-headers-temporary-email: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/email-headers-temporary-email"
+    },
+    {
+      "name": "/blog/email-headers-temporary-email: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/email-headers-temporary-email: description 70-170 chars",
+      "pass": true,
+      "details": 154
+    },
+    {
+      "name": "/blog/email-headers-temporary-email: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/email-headers-temporary-email: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/email-headers-temporary-email: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/email-headers-temporary-email: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/temporary-email-vs-email-alias: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/temporary-email-vs-email-alias: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/temporary-email-vs-email-alias: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-vs-email-alias"
+    },
+    {
+      "name": "/blog/temporary-email-vs-email-alias: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-vs-email-alias"
+    },
+    {
+      "name": "/blog/temporary-email-vs-email-alias: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/temporary-email-vs-email-alias: description 70-170 chars",
+      "pass": true,
+      "details": 144
+    },
+    {
+      "name": "/blog/temporary-email-vs-email-alias: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-vs-email-alias: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/temporary-email-vs-email-alias: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-vs-email-alias: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-vs-email-alias: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/temporary-email-public-wifi: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/temporary-email-public-wifi: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/temporary-email-public-wifi: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-public-wifi"
+    },
+    {
+      "name": "/blog/temporary-email-public-wifi: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-public-wifi"
+    },
+    {
+      "name": "/blog/temporary-email-public-wifi: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/temporary-email-public-wifi: description 70-170 chars",
+      "pass": true,
+      "details": 153
+    },
+    {
+      "name": "/blog/temporary-email-public-wifi: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-public-wifi: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/temporary-email-public-wifi: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-public-wifi: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-public-wifi: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/psychology-of-email-spam: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/psychology-of-email-spam: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/psychology-of-email-spam: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/psychology-of-email-spam"
+    },
+    {
+      "name": "/blog/psychology-of-email-spam: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/psychology-of-email-spam"
+    },
+    {
+      "name": "/blog/psychology-of-email-spam: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/psychology-of-email-spam: description 70-170 chars",
+      "pass": true,
+      "details": 155
+    },
+    {
+      "name": "/blog/psychology-of-email-spam: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/psychology-of-email-spam: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/psychology-of-email-spam: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/psychology-of-email-spam: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/psychology-of-email-spam: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-qa-automation"
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-qa-automation"
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation: description 70-170 chars",
+      "pass": true,
+      "details": 155
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/temporary-email-for-chatgpt: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/temporary-email-for-chatgpt: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/temporary-email-for-chatgpt: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-chatgpt"
+    },
+    {
+      "name": "/blog/temporary-email-for-chatgpt: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-chatgpt"
+    },
+    {
+      "name": "/blog/temporary-email-for-chatgpt: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/temporary-email-for-chatgpt: description 70-170 chars",
+      "pass": true,
+      "details": 154
+    },
+    {
+      "name": "/blog/temporary-email-for-chatgpt: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-chatgpt: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/temporary-email-for-chatgpt: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-for-chatgpt: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-chatgpt: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/temporary-email-for-claude-ai: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/temporary-email-for-claude-ai: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/temporary-email-for-claude-ai: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-claude-ai"
+    },
+    {
+      "name": "/blog/temporary-email-for-claude-ai: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-claude-ai"
+    },
+    {
+      "name": "/blog/temporary-email-for-claude-ai: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/temporary-email-for-claude-ai: description 70-170 chars",
+      "pass": true,
+      "details": 137
+    },
+    {
+      "name": "/blog/temporary-email-for-claude-ai: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-claude-ai: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/temporary-email-for-claude-ai: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-for-claude-ai: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-claude-ai: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "/blog/temporary-email-for-ai-tools: 200",
+      "pass": true,
+      "details": 200
+    },
+    {
+      "name": "/blog/temporary-email-for-ai-tools: one H1",
+      "pass": true,
+      "details": 1
+    },
+    {
+      "name": "/blog/temporary-email-for-ai-tools: self canonical",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-ai-tools"
+    },
+    {
+      "name": "/blog/temporary-email-for-ai-tools: og:url matches",
+      "pass": true,
+      "details": "https://tempmailnova.com/blog/temporary-email-for-ai-tools"
+    },
+    {
+      "name": "/blog/temporary-email-for-ai-tools: indexable",
+      "pass": true,
+      "details": "index, follow"
+    },
+    {
+      "name": "/blog/temporary-email-for-ai-tools: description 70-170 chars",
+      "pass": true,
+      "details": 153
+    },
+    {
+      "name": "/blog/temporary-email-for-ai-tools: valid JSON-LD",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-ai-tools: in-page anchors resolve",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "/blog/temporary-email-for-ai-tools: every link/button has a name",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-for-ai-tools: BlogPosting + BreadcrumbList",
+      "pass": true,
+      "details": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "name": "/blog/temporary-email-for-ai-tools: no FAQPage markup",
+      "pass": true
+    },
+    {
+      "name": "Titles are unique",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Descriptions are unique",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "No broken internal links",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "Every guide is linked from the guides index (no orphans)",
+      "pass": true,
+      "details": 23
+    },
+    {
+      "name": "Unknown URL returns real 404",
+      "pass": true,
+      "details": 404
+    },
+    {
+      "name": "404 page is noindex",
+      "pass": true
+    },
+    {
+      "name": "/blog @320: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @320: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @320: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @320: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @320: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @320: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @320: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/blog/how-temporary-email-works @320: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @320: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @320: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @320: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @320: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @320: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @320: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @320: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @320: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @320: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @320: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @320: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/about @320: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @320: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @320: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @320: body text 16px+",
+      "pass": true,
+      "details": 16
+    },
+    {
+      "name": "/how-it-works @320: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @320: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @320: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @320: body text 16px+",
+      "pass": true,
+      "details": 16
+    },
+    {
+      "name": "/faq @320: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq @320: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq @320: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @320: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @320: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @320: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @320: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/privacy @320: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @320: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @320: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @320: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/terms @320: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @320: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @320: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @320: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/cookies @320: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @320: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @320: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @320: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/this-page-does-not-exist @320: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/this-page-does-not-exist @320: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/this-page-does-not-exist @320: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/ @320: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @375: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @375: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @375: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @375: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @375: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @375: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @375: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/blog/how-temporary-email-works @375: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @375: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @375: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @375: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @375: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @375: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @375: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @375: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @375: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @375: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @375: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @375: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/about @375: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @375: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @375: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @375: body text 16px+",
+      "pass": true,
+      "details": 16
+    },
+    {
+      "name": "/how-it-works @375: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @375: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @375: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @375: body text 16px+",
+      "pass": true,
+      "details": 16
+    },
+    {
+      "name": "/faq @375: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq @375: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq @375: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @375: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @375: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @375: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @375: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/privacy @375: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @375: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @375: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @375: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/terms @375: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @375: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @375: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @375: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/cookies @375: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @375: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @375: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @375: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/this-page-does-not-exist @375: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/this-page-does-not-exist @375: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/this-page-does-not-exist @375: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/ @375: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @390: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @390: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @390: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @390: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @390: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @390: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @390: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/blog/how-temporary-email-works @390: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @390: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @390: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @390: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @390: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @390: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @390: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @390: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @390: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @390: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @390: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @390: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/about @390: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @390: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @390: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @390: body text 16px+",
+      "pass": true,
+      "details": 16
+    },
+    {
+      "name": "/how-it-works @390: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @390: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @390: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @390: body text 16px+",
+      "pass": true,
+      "details": 16
+    },
+    {
+      "name": "/faq @390: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq @390: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq @390: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @390: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @390: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @390: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @390: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/privacy @390: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @390: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @390: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @390: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/terms @390: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @390: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @390: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @390: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/cookies @390: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @390: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @390: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @390: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/this-page-does-not-exist @390: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/this-page-does-not-exist @390: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/this-page-does-not-exist @390: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/ @390: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @430: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @430: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @430: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @430: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @430: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @430: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @430: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/blog/how-temporary-email-works @430: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @430: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @430: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @430: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @430: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @430: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @430: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @430: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @430: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @430: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @430: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @430: body text 16px+",
+      "pass": true,
+      "details": 18
+    },
+    {
+      "name": "/about @430: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @430: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @430: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @430: body text 16px+",
+      "pass": true,
+      "details": 16
+    },
+    {
+      "name": "/how-it-works @430: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @430: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @430: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @430: body text 16px+",
+      "pass": true,
+      "details": 16
+    },
+    {
+      "name": "/faq @430: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq @430: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq @430: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @430: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @430: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @430: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @430: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/privacy @430: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @430: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @430: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @430: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/terms @430: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @430: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @430: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @430: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/cookies @430: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @430: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @430: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @430: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/this-page-does-not-exist @430: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/this-page-does-not-exist @430: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/this-page-does-not-exist @430: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/ @430: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @768: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @768: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @768: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @768: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @768: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @768: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @768: body text 16px+",
+      "pass": true,
+      "details": 19
+    },
+    {
+      "name": "/blog/how-temporary-email-works @768: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @768: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @768: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @768: body text 16px+",
+      "pass": true,
+      "details": 19
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @768: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @768: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @768: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @768: body text 16px+",
+      "pass": true,
+      "details": 19
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @768: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @768: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @768: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @768: body text 16px+",
+      "pass": true,
+      "details": 19
+    },
+    {
+      "name": "/about @768: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @768: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @768: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @768: body text 16px+",
+      "pass": true,
+      "details": 16
+    },
+    {
+      "name": "/how-it-works @768: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @768: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @768: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @768: body text 16px+",
+      "pass": true,
+      "details": 16
+    },
+    {
+      "name": "/faq @768: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq @768: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq @768: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @768: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @768: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @768: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @768: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/privacy @768: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @768: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @768: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @768: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/terms @768: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @768: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @768: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @768: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/cookies @768: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @768: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @768: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @768: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/this-page-does-not-exist @768: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/this-page-does-not-exist @768: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/this-page-does-not-exist @768: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/ @768: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @1024: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @1024: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @1024: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @1024: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @1024: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @1024: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @1024: body text 16px+",
+      "pass": true,
+      "details": 19
+    },
+    {
+      "name": "/blog/what-is-temporary-email @1024: line length at most 720px",
+      "pass": true,
+      "details": 654
+    },
+    {
+      "name": "/blog/how-temporary-email-works @1024: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @1024: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @1024: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @1024: body text 16px+",
+      "pass": true,
+      "details": 19
+    },
+    {
+      "name": "/blog/how-temporary-email-works @1024: line length at most 720px",
+      "pass": true,
+      "details": 654
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @1024: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @1024: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @1024: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @1024: body text 16px+",
+      "pass": true,
+      "details": 19
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @1024: line length at most 720px",
+      "pass": true,
+      "details": 654
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @1024: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @1024: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @1024: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @1024: body text 16px+",
+      "pass": true,
+      "details": 19
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @1024: line length at most 720px",
+      "pass": true,
+      "details": 654
+    },
+    {
+      "name": "/about @1024: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @1024: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @1024: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @1024: body text 16px+",
+      "pass": true,
+      "details": 16
+    },
+    {
+      "name": "/about @1024: line length at most 720px",
+      "pass": true,
+      "details": 551.390625
+    },
+    {
+      "name": "/how-it-works @1024: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @1024: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @1024: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @1024: body text 16px+",
+      "pass": true,
+      "details": 16
+    },
+    {
+      "name": "/how-it-works @1024: line length at most 720px",
+      "pass": true,
+      "details": 551.390625
+    },
+    {
+      "name": "/faq @1024: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq @1024: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq @1024: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @1024: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @1024: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @1024: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @1024: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/contact @1024: line length at most 720px",
+      "pass": true,
+      "details": 361.59375
+    },
+    {
+      "name": "/privacy @1024: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @1024: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @1024: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @1024: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/privacy @1024: line length at most 720px",
+      "pass": true,
+      "details": 684
+    },
+    {
+      "name": "/terms @1024: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @1024: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @1024: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @1024: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/terms @1024: line length at most 720px",
+      "pass": true,
+      "details": 684
+    },
+    {
+      "name": "/cookies @1024: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @1024: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @1024: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @1024: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/cookies @1024: line length at most 720px",
+      "pass": true,
+      "details": 684
+    },
+    {
+      "name": "/this-page-does-not-exist @1024: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/this-page-does-not-exist @1024: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/this-page-does-not-exist @1024: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/ @1024: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @1440: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @1440: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog @1440: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @1440: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @1440: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @1440: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/what-is-temporary-email @1440: body text 16px+",
+      "pass": true,
+      "details": 19
+    },
+    {
+      "name": "/blog/what-is-temporary-email @1440: line length at most 720px",
+      "pass": true,
+      "details": 700
+    },
+    {
+      "name": "/blog/how-temporary-email-works @1440: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @1440: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @1440: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/how-temporary-email-works @1440: body text 16px+",
+      "pass": true,
+      "details": 19
+    },
+    {
+      "name": "/blog/how-temporary-email-works @1440: line length at most 720px",
+      "pass": true,
+      "details": 700
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @1440: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @1440: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @1440: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @1440: body text 16px+",
+      "pass": true,
+      "details": 19
+    },
+    {
+      "name": "/blog/email-headers-temporary-email @1440: line length at most 720px",
+      "pass": true,
+      "details": 700
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @1440: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @1440: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @1440: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @1440: body text 16px+",
+      "pass": true,
+      "details": 19
+    },
+    {
+      "name": "/blog/temporary-email-qa-automation @1440: line length at most 720px",
+      "pass": true,
+      "details": 700
+    },
+    {
+      "name": "/about @1440: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @1440: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @1440: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/about @1440: body text 16px+",
+      "pass": true,
+      "details": 16
+    },
+    {
+      "name": "/about @1440: line length at most 720px",
+      "pass": true,
+      "details": 674.46875
+    },
+    {
+      "name": "/how-it-works @1440: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @1440: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @1440: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/how-it-works @1440: body text 16px+",
+      "pass": true,
+      "details": 16
+    },
+    {
+      "name": "/how-it-works @1440: line length at most 720px",
+      "pass": true,
+      "details": 674.46875
+    },
+    {
+      "name": "/faq @1440: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq @1440: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/faq @1440: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @1440: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @1440: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @1440: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/contact @1440: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/contact @1440: line length at most 720px",
+      "pass": true,
+      "details": 441.59375
+    },
+    {
+      "name": "/privacy @1440: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @1440: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @1440: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/privacy @1440: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/privacy @1440: line length at most 720px",
+      "pass": true,
+      "details": 700
+    },
+    {
+      "name": "/terms @1440: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @1440: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @1440: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/terms @1440: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/terms @1440: line length at most 720px",
+      "pass": true,
+      "details": 700
+    },
+    {
+      "name": "/cookies @1440: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @1440: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @1440: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/cookies @1440: body text 16px+",
+      "pass": true,
+      "details": 17
+    },
+    {
+      "name": "/cookies @1440: line length at most 720px",
+      "pass": true,
+      "details": 700
+    },
+    {
+      "name": "/this-page-does-not-exist @1440: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/this-page-does-not-exist @1440: no text under 13px",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/this-page-does-not-exist @1440: block targets at least 24px tall",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "/ @1440: no horizontal overflow",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "Contrast .page-meta ≥ 4.5:1",
+      "pass": true,
+      "details": "5.31"
+    },
+    {
+      "name": "Contrast .nova-breadcrumbs a ≥ 4.5:1",
+      "pass": true,
+      "details": "6.22"
+    },
+    {
+      "name": "Contrast .section-kicker ≥ 4.5:1",
+      "pass": true,
+      "details": "4.98"
+    },
+    {
+      "name": "Contrast .prose-nova p ≥ 4.5:1",
+      "pass": true,
+      "details": "10.36"
+    },
+    {
+      "name": "Contrast .prose-nova a ≥ 4.5:1",
+      "pass": true,
+      "details": "6.81"
+    },
+    {
+      "name": "Contrast .row-meta ≥ 4.5:1",
+      "pass": true,
+      "details": "5.31"
+    },
+    {
+      "name": "Contrast .toc a ≥ 4.5:1",
+      "pass": true,
+      "details": "6.94"
+    },
+    {
+      "name": "Contrast .callout ≥ 4.5:1",
+      "pass": true,
+      "details": "9.95"
+    },
+    {
+      "name": "Contrast .aside-cta p ≥ 4.5:1",
+      "pass": true,
+      "details": "5.66"
+    },
+    {
+      "name": "Contrast .nova-footer p ≥ 4.5:1",
+      "pass": true,
+      "details": "5.17"
+    },
+    {
+      "name": "Contrast caption ≥ 4.5:1",
+      "pass": true,
+      "details": "5.31"
+    },
+    {
+      "name": "First Tab reaches skip link",
+      "pass": true
+    },
+    {
+      "name": "Skip link moves focus to main content",
+      "pass": true
+    },
+    {
+      "name": "TOC link scrolls to its section",
+      "pass": true,
+      "details": "#1-the-sender-looks-up-where-to-deliver"
+    },
+    {
+      "name": "Article FAQ opens with keyboard",
+      "pass": true
+    },
+    {
+      "name": "Mobile menu opens on content pages",
+      "pass": true
+    },
+    {
+      "name": "Mobile menu closes on Escape and returns focus",
+      "pass": true
+    },
+    {
+      "name": "Empty submit shows field errors without sending",
+      "pass": true
+    },
+    {
+      "name": "Invalid fields are marked aria-invalid",
+      "pass": true
+    },
+    {
+      "name": "Focus moves to first invalid field",
+      "pass": true
+    },
+    {
+      "name": "Failed send shows an error, not a success message",
+      "pass": true
+    },
+    {
+      "name": "Failed send keeps the typed message",
+      "pass": true
+    },
+    {
+      "name": "Successful send confirms and clears the form",
+      "pass": true
+    },
+    {
+      "name": "EmailJS was only called through the mock",
+      "pass": true,
+      "details": 2
+    },
+    {
+      "name": "No JavaScript errors",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "failures": [],
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "title": "Temp Mail - Free Temporary & Disposable Email | TempMail Nova",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "WebApplication"
+      ]
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "title": "About TempMail Nova",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "title": "Contact & Support | TempMail Nova",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/faq",
+      "status": 200,
+      "title": "Temporary Email FAQ | TempMail Nova",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/how-it-works",
+      "status": 200,
+      "title": "How TempMail Nova Works",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/privacy",
+      "status": 200,
+      "title": "Privacy Policy | TempMail Nova",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/terms",
+      "status": 200,
+      "title": "Terms of Service | TempMail Nova",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/cookies",
+      "status": 200,
+      "title": "Cookie Policy | TempMail Nova",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog",
+      "status": 200,
+      "title": "Temporary Email & Privacy Guides | TempMail Nova",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/what-is-temporary-email",
+      "status": 200,
+      "title": "What Is Temporary Email? Uses, Risks & How It Works",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/how-temporary-email-works",
+      "status": 200,
+      "title": "How Does Temporary Email Work? A Step-by-Step Guide",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/protect-inbox-from-spam",
+      "status": 200,
+      "title": "How to Stop Email Spam: 9 Habits That Actually Work",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/temporary-email-vs-permanent-email",
+      "status": 200,
+      "title": "Temporary Email vs Permanent Email: Which to Use When",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/email-privacy-in-2026",
+      "status": 200,
+      "title": "Email Privacy in 2026: What Your Address Reveals",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/best-temporary-email-services",
+      "status": 200,
+      "title": "Best Temporary Email Services: 8 Things to Check First",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/temporary-email-for-otp",
+      "status": 200,
+      "title": "Temporary Email for OTP Codes: Tips & Troubleshooting",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/temporary-email-for-shopping",
+      "status": 200,
+      "title": "Temporary Email for Online Shopping: Get Codes, Skip Spam",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/temporary-email-for-testing",
+      "status": 200,
+      "title": "Temporary Email for Testing: QA Guide for Developers",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/are-temporary-email-addresses-safe",
+      "status": 200,
+      "title": "Is Temporary Email Safe? Real Risks and How to Stay Safe",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/disposable-email-data-breach",
+      "status": 200,
+      "title": "Can Disposable Email Protect You From Data Breaches?",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/temporary-email-for-software-demos",
+      "status": 200,
+      "title": "Temporary Email for SaaS Demos: Try First, Talk Later",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/avoid-email-spam-ebooks",
+      "status": 200,
+      "title": "How to Download Free Ebooks Without Email Spam",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/web-scraping-email-spam",
+      "status": 200,
+      "title": "Web Scraping and Email Spam: How to Protect Your Address",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/temporary-email-for-gaming",
+      "status": 200,
+      "title": "Temporary Email for Gaming: When It Is Safe and When Not",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/email-headers-temporary-email",
+      "status": 200,
+      "title": "How to Read Email Headers: SPF, DKIM & DMARC Explained",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/temporary-email-vs-email-alias",
+      "status": 200,
+      "title": "Temporary Email vs Email Alias: Which One Do You Need?",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/temporary-email-public-wifi",
+      "status": 200,
+      "title": "Temporary Email for Public Wi-Fi: Safe Sign-In Tips",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/psychology-of-email-spam",
+      "status": 200,
+      "title": "The Psychology of Email Spam: Why We Keep Opening It",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/temporary-email-qa-automation",
+      "status": 200,
+      "title": "Email Testing in CI: Playwright, Cypress & Temp Inboxes",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/temporary-email-for-chatgpt",
+      "status": 200,
+      "title": "Can You Use a Temporary Email for ChatGPT? Read This First",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/temporary-email-for-claude-ai",
+      "status": 200,
+      "title": "Temporary Email for Claude AI? Which Email to Use Instead",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "path": "/blog/temporary-email-for-ai-tools",
+      "status": 200,
+      "title": "Temporary Email for AI Tools: Try New Apps Safely",
+      "h1": 1,
+      "jsonld": [
+        "WebSite",
+        "Organization",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    }
+  ],
+  "links": {
+    "/": 200,
+    "/blog": 200,
+    "/faq": 200,
+    "/how-it-works": 200,
+    "/blog/temporary-email-vs-permanent-email": 200,
+    "/privacy": 200,
+    "/about": 200,
+    "/blog/what-is-temporary-email": 200,
+    "/blog/email-privacy-in-2026": 200,
+    "/blog/best-temporary-email-services": 200,
+    "/contact": 200,
+    "/terms": 200,
+    "/cookies": 200,
+    "/blog/are-temporary-email-addresses-safe": 200,
+    "/blog/temporary-email-for-otp": 200,
+    "/blog/how-temporary-email-works": 200,
+    "/blog/temporary-email-vs-email-alias": 200,
+    "/blog/protect-inbox-from-spam": 200,
+    "/blog/disposable-email-data-breach": 200,
+    "/blog/web-scraping-email-spam": 200,
+    "/blog/temporary-email-public-wifi": 200,
+    "/blog/psychology-of-email-spam": 200,
+    "/blog/temporary-email-for-shopping": 200,
+    "/blog/temporary-email-for-software-demos": 200,
+    "/blog/avoid-email-spam-ebooks": 200,
+    "/blog/temporary-email-for-gaming": 200,
+    "/blog/temporary-email-for-chatgpt": 200,
+    "/blog/temporary-email-for-claude-ai": 200,
+    "/blog/temporary-email-for-ai-tools": 200,
+    "/blog/temporary-email-for-testing": 200,
+    "/blog/email-headers-temporary-email": 200,
+    "/blog/temporary-email-qa-automation": 200
+  },
+  "notes": [
+    "EmailJS requests were intercepted; no contact message was sent.",
+    "Contrast is computed for key text styles against their rendered background colour."
+  ]
+}

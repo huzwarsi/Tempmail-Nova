@@ -38,6 +38,9 @@ const smtpRoutes = require('./routes/smtpRoutes'); // ← Haraka bridge
 
 const app = express();
 
+// Email data is never public search content. Applies to direct API-host responses too.
+app.use('/api', require('./middleware/privateDataHeaders'));
+
 // Trust proxy — required when running behind Nginx/Cloudflare/etc.
 app.set('trust proxy', 1);
 
