@@ -2,7 +2,7 @@
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, Download, Paperclip } from 'lucide-react';
-import API from '../../lib/api';
+import API, { getAttachmentDownloadUrl } from '../../lib/api';
 
 interface EmailViewerProps {
   email: any;
@@ -128,7 +128,8 @@ export default function EmailViewer({ email, onBack }: EmailViewerProps) {
 
   const senderName = fullEmail.sender?.name || fullEmail.sender?.address || 'Unknown sender';
   const senderAddress = fullEmail.sender?.name ? fullEmail.sender?.address : '';
-  const received = new Date(fullEmail.createdAt);
+  const parsedDate = fullEmail.createdAt ? new Date(fullEmail.createdAt) : null;
+  const received = parsedDate && !isNaN(parsedDate.getTime()) ? parsedDate : new Date();
   const attachments: any[] = fullEmail.attachments || [];
 
   return (
@@ -154,7 +155,7 @@ export default function EmailViewer({ email, onBack }: EmailViewerProps) {
           <ul>
             {attachments.map((att: any) => (
               <li key={att.attachmentId}>
-                <a href={`/api/v1/email/attachment/${att.attachmentId}`} download={att.filename} rel="nofollow">
+                <a href={getAttachmentDownloadUrl(att.attachmentId)} download={att.filename} target="_blank" rel="noopener noreferrer nofollow">
                   <Download size={14} aria-hidden="true" />
                   <span className="mail-viewer-filename">{att.filename}</span>
                   {att.size ? <small>{formatSize(att.size)}</small> : null}

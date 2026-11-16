@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
 
 export const SITE_URL = 'https://tempmailnova.com';
-export const HOME_TITLE = 'Temp Mail - Free Temporary & Disposable Email | TempMail Nova';
-export const HOME_DESCRIPTION = 'Create a free temporary email address in seconds. Receive verification emails without exposing your personal inbox. No signup required.';
+export const HOME_TITLE = 'Free Burner Email & Temp Mail Generator | TempMailNova';
+export const HOME_DESCRIPTION = 'Create a free burner email or temp mail address in seconds. Receive verification codes in a private disposable temporary inbox without registration.';
 export function publicMetadata(path: string, title: string, description: string): Metadata {
   const url = SITE_URL + path;
-  const fullTitle = title.includes('TempMail Nova') ? title : title + ' | TempMail Nova';
+  const fullTitle = title.includes('TempMail') ? title : title + ' | TempMail Nova';
   return {
     title: { absolute: fullTitle }, description,
     alternates: { canonical: url },

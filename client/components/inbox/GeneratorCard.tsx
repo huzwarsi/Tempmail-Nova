@@ -42,8 +42,13 @@ export default function GeneratorCard() {
   const handleCustomSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setCustomError('');
+    const clean = customUsername.toLowerCase().replace(/[^a-z0-9._-]/g, '');
+    if (clean.length < 3) {
+      setCustomError('Username must contain at least 3 letters, numbers, dots, or hyphens.');
+      return;
+    }
     try {
-      await createCustomInbox(customUsername, selectedDomain);
+      await createCustomInbox(clean, selectedDomain);
       setCustomModalOpen(false);
       setCustomUsername('');
     } catch (err: any) {

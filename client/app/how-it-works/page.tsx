@@ -3,7 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import PageHeader from '../../components/common/PageHeader';
 import { publicMetadata } from '../../lib/seo';
 
-export const metadata = publicMetadata('/how-it-works', 'How TempMail Nova Works', 'How to get a temporary email address, copy it, receive messages and what happens when the 24-hour mailbox expires, plus the technical details for the curious.');
+export const metadata = publicMetadata('/how-it-works', 'How Temporary Email Works | TempMail Nova', 'How to get a temporary email address, copy it, receive messages and what happens when the 24-hour mailbox expires, plus the technical details for the curious.');
 
 export default function HowItWorksPage() {
   return (
@@ -29,7 +29,7 @@ export default function HowItWorksPage() {
           <div><h2 id="expiry-heading">Expiry and deletion</h2></div>
           <div className="prose-nova">
             <p>Each mailbox expires <strong>24 hours after it is created</strong>, and the page shows a countdown. After that, you can no longer see its messages, and an automatic cleanup removes the mailbox, messages and attachments. The cleanup runs in the background, so removal can happen a little after the timer reaches zero.</p>
-            <p>If you open the site again on the same browser before expiry, it tries to reopen your current address. Save anything you need before the timer runs out.</p>
+            <p>If you open the site again on the same browser before expiry, it tries to reopen your current address. Save anything you need before the timer runs out. If you need ongoing access or password recovery, compare <Link href="/blog/temporary-email-vs-permanent-email">temporary vs permanent email</Link> before choosing an address.</p>
           </div>
         </section>
 
@@ -50,7 +50,7 @@ export default function HowItWorksPage() {
           <div><h2 id="privacy-heading">Privacy, in plain terms</h2></div>
           <div className="prose-nova">
             <p>The website you sign up with only sees the temporary address. However, the inbox is not protected by a password: <strong>anyone who knows an address may be able to read its messages</strong>. Random addresses are hard to guess; short custom names are not.</p>
-            <p>Do not use a temporary inbox for banking, healthcare, government services, work, or accounts you want to keep. See our <Link href="/privacy">privacy policy</Link> for what the service itself records.</p>
+            <p>Do not use a temporary inbox for banking, healthcare, government services, work, or accounts you want to keep; our guide on <Link href="/blog/are-temporary-email-addresses-safe">temporary email safety and risks</Link> explains why. See our <Link href="/privacy">privacy policy</Link> for what the service itself records.</p>
           </div>
         </section>
 

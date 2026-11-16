@@ -54,6 +54,7 @@ export const InboxProvider = ({ children }: { children: React.ReactNode }) => {
   const [inboxError, setInboxError] = useState('');
   const knownMessages = useRef(new Map<string, Set<string>>());
   const initialized = useRef(false);
+  const noticeTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   // Seed restored mail without counting it as a new delivery; deduplicate socket/poll events.
   const observeMessages = useCallback((address: string, messages: any[]) => {
     const known = knownMessages.current.get(address);
@@ -193,6 +194,21 @@ export const InboxProvider = ({ children }: { children: React.ReactNode }) => {
       if (saved) {
         setCurrentAddress(saved);
         fetchEmails(saved, false);
+        // Verify mailbox status and restore inboxDetails for timer
+        API.get(`/inbox/${encodeURIComponent(saved)}`)
+          .then(({ data }) => {
+            if (data?.inbox) {
+              const expiresAt = new Date(data.inbox.expiresAt).getTime();
+              if (!isNaN(expiresAt) && expiresAt <= Date.now()) {
+                generateRandomInbox('automatic');
+              } else {
+                setInboxDetails(data.inbox);
+              }
+            }
+          })
+          .catch(() => {
+            generateRandomInbox('automatic');
+          });
       } else {
         generateRandomInbox();
       }
@@ -205,31 +221,39 @@ export const InboxProvider = ({ children }: { children: React.ReactNode }) => {
     if (!currentAddress) return;
 
     const socket = getSocket();
+    let handleNewEmail: ((newEmail: any) => void) | undefined;
+
     if (socket) {
       socket.emit('join_inbox', currentAddress);
 
-      const handleNewEmail = (newEmail: any) => {
+      handleNewEmail = (newEmail: any) => {
         if (newEmail.inboxAddress?.toLowerCase() === currentAddress?.toLowerCase()) {
           observeMessages(currentAddress, [newEmail]);
           setEmails((prev) => prev.some(email => email._id === newEmail._id) ? prev : [newEmail, ...prev]);
           setNewEmailNotice(true);
           playNotificationPing();
-          setTimeout(() => setNewEmailNotice(false), 5000);
+          if (noticeTimeoutRef.current) clearTimeout(noticeTimeoutRef.current);
+          noticeTimeoutRef.current = setTimeout(() => setNewEmailNotice(false), 5000);
         }
       };
 
       socket.on('email_received', handleNewEmail);
+    }
 
-      const pollInterval = setInterval(() => {
-        fetchEmails(currentAddress, false);
-      }, 5000);
+    const pollInterval = setInterval(() => {
+      fetchEmails(currentAddress, false);
+    }, 5000);
 
-      return () => {
+    return () => {
+      if (socket && handleNewEmail) {
         socket.emit('leave_inbox', currentAddress);
         socket.off('email_received', handleNewEmail);
-        clearInterval(pollInterval);
-      };
-    }
+      }
+      clearInterval(pollInterval);
+      if (noticeTimeoutRef.current) {
+        clearTimeout(noticeTimeoutRef.current);
+      }
+    };
   }, [currentAddress, fetchEmails, observeMessages]);
 
   return (

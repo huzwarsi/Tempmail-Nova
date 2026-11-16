@@ -6,10 +6,10 @@ export default function Hero() {
     <div className="hero-intro">
       <div>
         <span className="section-kicker">FREE DISPOSABLE EMAIL. NO SIGNUP.</span>
-        <h1 id="hero-heading">Free temporary email.<br /><span>Keep your inbox personal.</span></h1>
+        <h1 id="hero-heading">Create a Free Burner Email in Seconds</h1>
       </div>
       <div className="hero-explanation">
-        <p>Receive verification codes and one-time messages without sharing your personal email address. Your temporary inbox is ready in seconds.</p>
+        <p>Generate a disposable temp mail address to receive verification codes and one-time messages without sharing your personal email. Your temporary inbox is ready instantly, no signup required.</p>
         <Link href="#how-it-works" data-track="click_how_it_works">How it works <ArrowDown size={15} aria-hidden="true" /></Link>
       </div>
     </div>

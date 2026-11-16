@@ -3,7 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import PageHeader from '../../components/common/PageHeader';
 import { publicMetadata } from '../../lib/seo';
 
-export const metadata = publicMetadata('/about', 'About TempMail Nova', 'What TempMail Nova is for, how the service works, the limits we are open about, how our guides are edited, and how to contact us.');
+export const metadata = publicMetadata('/about', 'About TempMail Nova | Free Disposable Email Service', 'What TempMail Nova is for, how the service works, the limits we are open about, how our guides are edited, and how to contact us.');
 
 export default function AboutPage() {
   return (

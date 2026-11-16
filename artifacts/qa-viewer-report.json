@@ -1,0 +1,324 @@
+{
+  "checks": [
+    {
+      "name": "@1440 HTML email is rendered as HTML (not text)",
+      "pass": true,
+      "details": "Welcome to Acme\n\nYour verification code is 482915.\n\nConfirm your email\n\nProduct "
+    },
+    {
+      "name": "@1440 image renders as an image, not a URL",
+      "pass": true,
+      "details": {
+        "src": "https://cdn.mcauto-images-production.sendgrid.net/abc/logo.png",
+        "loaded": true,
+        "width": 483,
+        "visible": true
+      }
+    },
+    {
+      "name": "@1440 SendGrid http image requested over https",
+      "pass": true,
+      "details": [
+        {
+          "url": "https://cdn.mcauto-images-production.sendgrid.net/abc/logo.png",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "name": "@1440 images sent without referrer",
+      "pass": true,
+      "details": [
+        {
+          "url": "https://cdn.mcauto-images-production.sendgrid.net/abc/logo.png",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "name": "@1440 image is responsive within the message",
+      "pass": true,
+      "details": {
+        "img": 483,
+        "body": 523
+      }
+    },
+    {
+      "name": "@1440 broken image with alt shows its alt text",
+      "pass": true,
+      "details": "Product photo"
+    },
+    {
+      "name": "@1440 broken image without alt is hidden",
+      "pass": true
+    },
+    {
+      "name": "@1440 link works and opens in a new tab",
+      "pass": true,
+      "details": {
+        "href": "https://acme.example/verify?token=abc123",
+        "target": "_blank"
+      }
+    },
+    {
+      "name": "@1440 scripts in the email cannot run",
+      "pass": true
+    },
+    {
+      "name": "@1440 email CSS cannot restyle the site",
+      "pass": true,
+      "details": "rgb(255, 255, 255)"
+    },
+    {
+      "name": "@1440 iframe is sandboxed without allow-scripts",
+      "pass": true,
+      "details": "allow-same-origin allow-popups allow-popups-to-escape-sandbox"
+    },
+    {
+      "name": "@1440 frame height fits its content",
+      "pass": true,
+      "details": {
+        "sandbox": "allow-same-origin allow-popups allow-popups-to-escape-sandbox",
+        "logo": {
+          "src": "https://cdn.mcauto-images-production.sendgrid.net/abc/logo.png",
+          "loaded": true,
+          "width": 483,
+          "visible": true
+        },
+        "bodyWidth": 523,
+        "fallback": "Product photo",
+        "spacerHidden": true,
+        "strong": "700",
+        "h1": true,
+        "link": {
+          "href": "https://acme.example/verify?token=abc123",
+          "target": "_blank"
+        },
+        "text": "Welcome to Acme\n\nYour verification code is 482915.\n\nConfirm your email\n\nProduct photo\nCode expires in 10 minutes",
+        "iframeHeight": 810,
+        "docHeight": 810,
+        "scriptRan": false
+      }
+    },
+    {
+      "name": "@1440 no header JSON or tabs shown",
+      "pass": true
+    },
+    {
+      "name": "@1440 new card style (1px border, 14px radius)",
+      "pass": true,
+      "details": {
+        "pwned": false,
+        "pageBg": "rgb(255, 255, 255)",
+        "headerVisible": true,
+        "whole": "Back to inbox\nConfirm your email address for Acme\nA\nAcme Accounts\nno-reply@acme.example\nSep 30, 2026, 11:53 PM\n1 attachment\nOnly open files you were expecting.\nwelcome-guide-with-a-rather-long-file-name.pdf\n240 KB",
+        "border": "1px",
+        "radius": "14px",
+        "overflow": 0,
+        "viewerOverflow": 0
+      }
+    },
+    {
+      "name": "@1440 no page or viewer horizontal overflow",
+      "pass": true,
+      "details": {
+        "pwned": false,
+        "pageBg": "rgb(255, 255, 255)",
+        "headerVisible": true,
+        "whole": "Back to inbox\nConfirm your email address for Acme\nA\nAcme Accounts\nno-reply@acme.example\nSep 30, 2026, 11:53 PM\n1 attachment\nOnly open files you were expecting.\nwelcome-guide-with-a-rather-long-file-name.pdf\n240 KB",
+        "border": "1px",
+        "radius": "14px",
+        "overflow": 0,
+        "viewerOverflow": 0
+      }
+    },
+    {
+      "name": "@1440 attachment listed with size",
+      "pass": true
+    },
+    {
+      "name": "@1440 Back returns to inbox",
+      "pass": true
+    },
+    {
+      "name": "@1440 plain-text email keeps paragraphs",
+      "pass": true,
+      "details": "Hello,\n\nYour download is ready: https://files.example/report.pdf.\n\nThanks"
+    },
+    {
+      "name": "@1440 plain-text links are clickable",
+      "pass": true
+    },
+    {
+      "name": "@1440 load error is shown with a way back",
+      "pass": true
+    },
+    {
+      "name": "@1440 no JavaScript errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "@390 HTML email is rendered as HTML (not text)",
+      "pass": true,
+      "details": "Welcome to Acme\n\nYour verification code is 482915.\n\nConfirm your email\n\nProduct "
+    },
+    {
+      "name": "@390 image renders as an image, not a URL",
+      "pass": true,
+      "details": {
+        "src": "https://cdn.mcauto-images-production.sendgrid.net/abc/logo.png",
+        "loaded": true,
+        "width": 316,
+        "visible": true
+      }
+    },
+    {
+      "name": "@390 SendGrid http image requested over https",
+      "pass": true,
+      "details": [
+        {
+          "url": "https://cdn.mcauto-images-production.sendgrid.net/abc/logo.png",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "name": "@390 images sent without referrer",
+      "pass": true,
+      "details": [
+        {
+          "url": "https://cdn.mcauto-images-production.sendgrid.net/abc/logo.png",
+          "referer": ""
+        }
+      ]
+    },
+    {
+      "name": "@390 image is responsive within the message",
+      "pass": true,
+      "details": {
+        "img": 316,
+        "body": 356
+      }
+    },
+    {
+      "name": "@390 broken image with alt shows its alt text",
+      "pass": true,
+      "details": "Product photo"
+    },
+    {
+      "name": "@390 broken image without alt is hidden",
+      "pass": true
+    },
+    {
+      "name": "@390 link works and opens in a new tab",
+      "pass": true,
+      "details": {
+        "href": "https://acme.example/verify?token=abc123",
+        "target": "_blank"
+      }
+    },
+    {
+      "name": "@390 scripts in the email cannot run",
+      "pass": true
+    },
+    {
+      "name": "@390 email CSS cannot restyle the site",
+      "pass": true,
+      "details": "rgb(255, 255, 255)"
+    },
+    {
+      "name": "@390 iframe is sandboxed without allow-scripts",
+      "pass": true,
+      "details": "allow-same-origin allow-popups allow-popups-to-escape-sandbox"
+    },
+    {
+      "name": "@390 frame height fits its content",
+      "pass": true,
+      "details": {
+        "sandbox": "allow-same-origin allow-popups allow-popups-to-escape-sandbox",
+        "logo": {
+          "src": "https://cdn.mcauto-images-production.sendgrid.net/abc/logo.png",
+          "loaded": true,
+          "width": 316,
+          "visible": true
+        },
+        "bodyWidth": 356,
+        "fallback": "Product photo",
+        "spacerHidden": true,
+        "strong": "700",
+        "h1": true,
+        "link": {
+          "href": "https://acme.example/verify?token=abc123",
+          "target": "_blank"
+        },
+        "text": "Welcome to Acme\n\nYour verification code is 482915.\n\nConfirm your email\n\nProduct photo\nCode expires in 10 minutes",
+        "iframeHeight": 643,
+        "docHeight": 643,
+        "scriptRan": false
+      }
+    },
+    {
+      "name": "@390 no header JSON or tabs shown",
+      "pass": true
+    },
+    {
+      "name": "@390 new card style (1px border, 14px radius)",
+      "pass": true,
+      "details": {
+        "pwned": false,
+        "pageBg": "rgb(255, 255, 255)",
+        "headerVisible": true,
+        "whole": "Back to inbox\nConfirm your email address for Acme\nA\nAcme Accounts\nno-reply@acme.example\nSep 30, 2026, 11:53 PM\n1 attachment\nOnly open files you were expecting.\nwelcome-guide-with-a-rather-long-file-name.pdf\n240 KB",
+        "border": "1px",
+        "radius": "14px",
+        "overflow": 0,
+        "viewerOverflow": 0
+      }
+    },
+    {
+      "name": "@390 no page or viewer horizontal overflow",
+      "pass": true,
+      "details": {
+        "pwned": false,
+        "pageBg": "rgb(255, 255, 255)",
+        "headerVisible": true,
+        "whole": "Back to inbox\nConfirm your email address for Acme\nA\nAcme Accounts\nno-reply@acme.example\nSep 30, 2026, 11:53 PM\n1 attachment\nOnly open files you were expecting.\nwelcome-guide-with-a-rather-long-file-name.pdf\n240 KB",
+        "border": "1px",
+        "radius": "14px",
+        "overflow": 0,
+        "viewerOverflow": 0
+      }
+    },
+    {
+      "name": "@390 attachment listed with size",
+      "pass": true
+    },
+    {
+      "name": "@390 Back returns to inbox",
+      "pass": true
+    },
+    {
+      "name": "@390 plain-text email keeps paragraphs",
+      "pass": true,
+      "details": "Hello,\n\nYour download is ready: https://files.example/report.pdf.\n\nThanks"
+    },
+    {
+      "name": "@390 plain-text links are clickable",
+      "pass": true
+    },
+    {
+      "name": "@390 load error is shown with a way back",
+      "pass": true
+    },
+    {
+      "name": "@390 no JavaScript errors",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "failures": [],
+  "notes": [
+    "The API is mocked. The fixture HTML deliberately includes a <script> and a page-wide <style> to prove isolation even if server sanitizing missed them."
+  ]
+}
