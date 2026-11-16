@@ -124,7 +124,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <AuthProvider>
             <InboxProvider>
               <Navbar />
-              <main id="main-content" className="flex-1" tabIndex={-1}>{children}</main>
+              <main id="main-content" className="flex-1 pt-3 sm:pt-4 md:pt-5" tabIndex={-1}>{children}</main>
               <Footer />
             </InboxProvider>
           </AuthProvider>
