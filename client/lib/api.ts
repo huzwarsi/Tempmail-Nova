@@ -38,4 +38,9 @@ API.interceptors.request.use(
   (error) => Promise.reject(error)
 );
 
+export function getAttachmentDownloadUrl(attachmentId: string): string {
+  const base = getBaseURL();
+  return `${base}/email/attachment/${encodeURIComponent(attachmentId)}`;
+}
+
 export default API;

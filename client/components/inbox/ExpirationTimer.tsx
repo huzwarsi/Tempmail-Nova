@@ -7,29 +7,31 @@ interface ExpirationTimerProps {
   expiresAt?: string;
 }
 
+function computeTimeLeft(expiresAt?: string) {
+  if (!expiresAt) return { hours: 24, minutes: 0, seconds: 0 };
+  const target = new Date(expiresAt).getTime();
+  if (isNaN(target)) return { hours: 24, minutes: 0, seconds: 0 };
+  const diff = target - Date.now();
+  if (diff <= 0) return { hours: 0, minutes: 0, seconds: 0 };
+  return {
+    hours: Math.floor(diff / (1000 * 60 * 60)),
+    minutes: Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60)),
+    seconds: Math.floor((diff % (1000 * 60)) / 1000),
+  };
+}
+
 export default function ExpirationTimer({ expiresAt }: ExpirationTimerProps) {
-  const [timeLeft, setTimeLeft] = useState<{ hours: number; minutes: number; seconds: number }>({
-    hours: 24,
-    minutes: 0,
-    seconds: 0,
-  });
+  const [timeLeft, setTimeLeft] = useState(() => computeTimeLeft(expiresAt));
 
   useEffect(() => {
     if (!expiresAt) return;
+    setTimeLeft(computeTimeLeft(expiresAt));
 
     const interval = setInterval(() => {
-      const target = new Date(expiresAt).getTime();
-      const now = new Date().getTime();
-      const diff = target - now;
-
-      if (diff <= 0) {
-        setTimeLeft({ hours: 0, minutes: 0, seconds: 0 });
+      const remaining = computeTimeLeft(expiresAt);
+      setTimeLeft(remaining);
+      if (remaining.hours === 0 && remaining.minutes === 0 && remaining.seconds === 0) {
         clearInterval(interval);
-      } else {
-        const hours = Math.floor(diff / (1000 * 60 * 60));
-        const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-        const seconds = Math.floor((diff % (1000 * 60)) / 1000);
-        setTimeLeft({ hours, minutes, seconds });
       }
     }, 1000);
 

@@ -34,11 +34,11 @@ export const metadata: Metadata = {
     google: '9-59SHpJxsS8Z5gGw7n3VC75qEyWGngBkeq_VAPlN00',
   },
   title: {
-    default: 'Temp Mail | Free Temporary Email Generator',
+    default: 'Free Burner Email & Temp Mail Generator | TempMailNova',
     template: '%s',
   },
   description:
-    'Generate a free temporary email address instantly with TempMail Nova. Receive verification emails, OTPs and notifications in a disposable inbox without registration.',
+    'Create a free burner email or temp mail address in seconds. Receive verification codes in a private disposable temporary inbox without registration.',
   authors: [{ name: 'TempMail Nova Team' }],
   creator: 'TempMail Nova',
   publisher: 'TempMail Nova',
@@ -58,9 +58,9 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://tempmailnova.com',
     siteName: 'TempMail Nova',
-    title: 'Temp Mail | Free Temporary Email Generator',
+    title: 'Free Burner Email & Temp Mail Generator | TempMailNova',
     description:
-      'Generate a free temporary email address instantly with TempMail Nova. Receive verification emails, OTPs and notifications in a disposable inbox without registration.',
+      'Create a free burner email or temp mail address in seconds. Receive verification codes in a private disposable temporary inbox without registration.',
     images: [
       {
         url: 'https://tempmailnova.com/og-image.png',
@@ -72,8 +72,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Temp Mail | Free Temporary Email Generator',
-    description: 'Generate a free temporary email address instantly with TempMail Nova. Receive verification emails and OTPs without registration.',
+    title: 'Free Burner Email & Temp Mail Generator | TempMailNova',
+    description: 'Create a free burner email or temp mail address in seconds. Receive verification codes in a private disposable temporary inbox without registration.',
     images: ['https://tempmailnova.com/og-image.png'],
   },
   icons: {

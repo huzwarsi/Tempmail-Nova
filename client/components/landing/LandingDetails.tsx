@@ -19,7 +19,12 @@ export default function LandingDetails() {
     </section>
     <section className="use-cases nova-container" aria-labelledby="uses-heading">
       <div><span className="section-kicker">FOR THE MOMENTS IN BETWEEN</span><h2 id="uses-heading">Not every signup needs<br />your everyday email.</h2><p>A disposable email address is a short-lived inbox for receiving mail online. It keeps one-time messages separate from the conversations you want to keep.</p><Link href="/blog/temporary-email-vs-permanent-email" className="text-link" data-track="click_guide">When to use temporary email <ArrowUpRight size={16} aria-hidden="true" /></Link></div>
-      <dl className="use-list"><div><dt>Website signups</dt><dd>Try a site without adding another stream of promotions to your main inbox.</dd></div><div><dt>Verification emails</dt><dd>Receive a confirmation link or code for a one-time registration. Some sites do not accept disposable addresses.</dd></div><div><dt>Downloads & resources</dt><dd>Access an emailed resource without giving out your permanent address.</dd></div><div><dt>Testing your own product</dt><dd>Check signup and notification emails during manual QA, using non-sensitive test data.</dd></div></dl>
+      <dl className="use-list">
+        <div><dt>Website signups</dt><dd>Try a site without adding another stream of promotions to your main inbox.</dd></div>
+        <div><dt>Verification emails</dt><dd>Receive a confirmation link or code for a one-time registration. Read our guide on <Link href="/blog/temporary-email-for-otp" className="text-link">receiving verification codes</Link> to troubleshoot delivery delays.</dd></div>
+        <div><dt>Downloads & resources</dt><dd>Access an emailed resource or <Link href="/blog/avoid-email-spam-ebooks" className="text-link">download free PDFs</Link> without giving out your permanent address.</dd></div>
+        <div><dt>Testing your own product</dt><dd>Check signup and notification emails during <Link href="/blog/temporary-email-for-testing" className="text-link">manual QA testing</Link>, using non-sensitive test data.</dd></div>
+      </dl>
     </section>
     <section className="privacy-section" aria-labelledby="privacy-heading"><div className="nova-container privacy-grid">
       <div><span className="section-kicker">PRIVACY, WITHOUT THE BIG CLAIMS</span><h2 id="privacy-heading">Keep your personal<br />inbox private.</h2><p>Share a temporary address instead of your primary one. The website you use it with receives that address, so your personal inbox stays out of that signup.</p><Link href="/privacy" className="text-link">Read our privacy policy <ArrowUpRight size={16} aria-hidden="true" /></Link></div>
@@ -34,7 +39,7 @@ export default function LandingDetails() {
         <tr><th scope="row">Sending email</th><td>Receive only</td><td>Send and receive</td></tr>
         <tr><th scope="row">Account recovery</th><td>Not a suitable recovery address</td><td>Use an account you control long-term</td></tr>
       </tbody></table></div>
-      <p className="section-footnote">Need receipts, ongoing access, or password resets? Use a permanent address or a managed email alias.</p>
+      <p className="section-footnote">Need receipts, ongoing access, or password resets? Use a permanent address or a <Link href="/blog/temporary-email-vs-email-alias" className="text-link">managed email alias</Link>.</p>
     </section>
     <section className="resources nova-container" aria-labelledby="guides-heading">
       <div className="section-heading"><div><span className="section-kicker">A LITTLE KNOWLEDGE GOES A LONG WAY</span><h2 id="guides-heading">Make more informed inbox choices.</h2></div><Link href="/blog" data-track="click_guide">All email & privacy guides <ArrowUpRight size={17} aria-hidden="true" /></Link></div>

@@ -118,10 +118,14 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        title: 'How to get a temporary email address',
+        title: 'How to create a throwaway email address',
         paragraphs: [
-          'Open the [TempMail Nova homepage](/). An address is created automatically. Select **Copy email**, paste it into the form you are filling in, and keep the page open. New mail appears on its own; you can also use **Refresh inbox**. If you want a different address, choose **New address** or **Custom address**. Comparing providers? Use our [checklist for choosing a temporary email service](/blog/best-temporary-email-services).',
-          'If you want the technical detail behind this, read [how temporary email works](/blog/how-temporary-email-works).',
+          'If you need to know how to create a throwaway email address, the process takes only a few seconds on TempMail Nova:',
+          '1. Open the [TempMail Nova homepage](/). A random burner address is generated automatically without signup.',
+          '2. Select **Copy email** and paste it into the registration form, forum, or gated download you want to access.',
+          '3. Keep the browser page open. Inbound messages appear in your disposable inbox in real time.',
+          '4. Read your verification code, click your link, or download attachments, then select **Delete** to purge the inbox immediately. Unused mailboxes expire automatically after 24 hours.',
+          'If you want a specific prefix, choose **Custom address**. Comparing providers? Review our [checklist for choosing a temporary email service](/blog/best-temporary-email-services), or read [how temporary email works](/blog/how-temporary-email-works) for the underlying protocols.',
         ],
       },
     ],
@@ -354,8 +358,8 @@ export const BLOG_POSTS: BlogPost[] = [
         title: 'Edge cases people get wrong',
         list: [
           '**"It is just a free trial."** If you might convert to a paid plan, use a real address from the start. Changing the email on an account later is not always possible. Recorded [software demos](/blog/temporary-email-for-software-demos) are a different case.',
-          '**"I will only log in once."** Many services ask you to confirm the address again on a new device, weeks later.',
-          '**Order confirmations.** A temporary inbox receives them, but returns and shipping problems often happen after it has expired.',
+          '**"I will only log in once."** Many services ask you to confirm the address again on a new device weeks later, or require current inbox access to change addresses, as explained in our [Discord and gaming account recovery guide](/blog/temporary-email-for-gaming).',
+          '**Order confirmations.** A temporary inbox receives them, but returns and shipping problems often happen after it has expired. See our guide to [temporary email for online shopping](/blog/temporary-email-for-shopping).',
         ],
       },
     ],
@@ -759,7 +763,7 @@ export const BLOG_POSTS: BlogPost[] = [
           {
             title: 'You can lose the account you signed up for',
             paragraphs: [
-              'Password resets and security checks go to the account\'s email address. After the mailbox expires, you will not receive them. For many services, that means the account cannot be recovered.',
+              'Password resets and security checks go to the account\'s email address. After the mailbox expires, you will not receive them. For many platforms—including gaming profiles and Discord—losing access to the registration inbox makes recovery very difficult; see our notes on [temporary email for Discord and gaming](/blog/temporary-email-for-gaming).',
             ],
           },
           {
@@ -805,7 +809,7 @@ export const BLOG_POSTS: BlogPost[] = [
           'Use the random address rather than a custom one unless you need it.',
           'Act on the message right away, and save anything you need.',
           'Choose **Delete** when you are done if you want the messages gone sooner.',
-          'Switch to a permanent address or alias for anything you will return to.',
+          'Switch to a permanent address or alias for anything you will return to. If you are comparing providers, review our [checklist for choosing a temporary email service](/blog/best-temporary-email-services).',
         ],
       },
     ],
@@ -898,7 +902,7 @@ export const BLOG_POSTS: BlogPost[] = [
         list: [
           'Watching a recorded demo or product tour.',
           'Downloading a feature overview or spec sheet.',
-          'Seeing whether a self-serve sandbox covers what you need, using made-up data.',
+          'Seeing whether a self-serve sandbox covers what you need, using made-up data (see our guide on [temporary email for testing](/blog/temporary-email-for-testing)).',
         ],
       },
       {
@@ -958,7 +962,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: 'When to use your real address instead',
         paragraphs: [
-          'If you actually want the newsletter, or the download is part of a course or membership you will return to, use your real address or an alias. Updates, corrections and access links will keep arriving.',
+          'If you actually want the newsletter, or the download is part of a course or membership you will return to, use your real address or a [forwarding email alias](/blog/temporary-email-vs-email-alias). Updates, corrections and access links will keep arriving.',
         ],
       },
     ],
@@ -1003,7 +1007,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: 'Where a temporary inbox fits',
         paragraphs: [
-          'A temporary address is useful for joining a forum or community once, when the only email you need is the confirmation. It is not a good contact address to publish: it expires within a day, and people may try to reach you after that. For published contact details, use an alias you control.',
+          'A temporary address is useful for joining a forum or community once, when the only email you need is the [one-time confirmation code](/blog/temporary-email-for-otp). It is not a good contact address to publish: it expires within a day, and people may try to reach you after that. For published contact details, use a [forwarding alias you control](/blog/temporary-email-vs-email-alias).',
         ],
       },
       {
@@ -1024,7 +1028,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'temporary-email-for-gaming',
     title: "Temporary email for gaming: fine for forums, risky for accounts",
     seoTitle: "Temporary Email for Gaming: When It Is Safe and When Not",
-    description: "Should you use a temporary email for gaming? Fine for fan forums and newsletters, risky for game accounts with purchases, progress or friends. Here is why.",
+    description: "Should you use a temporary email for gaming or Discord? When disposable email works for forums, why Discord accounts face recovery risks, and safe gaming habits.",
     excerpt: 'Fan forums and one-off newsletters are fine. Any account with purchases, progress or friends needs an address you will still control.',
     topic: 'signups-verification',
     published: PUBLISHED,
@@ -1055,6 +1059,21 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       },
       {
+        title: 'Can you use a temp email for Discord?',
+        paragraphs: [
+          'A frequent question from gamers is whether you can use a temp email for Discord. While people often explore temporary mail for Discord to try a server or test an integration, relying on a short-lived inbox presents significant account recovery challenges:',
+        ],
+        list: [
+          '**Verification delivery is not guaranteed:** Many online platforms and communication services monitor signups and may flag or reject certain disposable domains or ask for alternative confirmation, such as phone verification. TempMail Nova cannot promise that verification messages from Discord will always be accepted or delivered.',
+          '**Email changes require current inbox access:** According to [Discord\'s official account guidance](https://support.discord.com/hc/en-us/articles/211510048-How-do-I-change-my-Email-Address), users must have access to their current registered email address to verify any email change, and Discord Support states that it cannot manually change or update an account\'s email address for you.',
+          '**Recovery challenges on expired inboxes:** If your temporary inbox has expired after 24 hours and Discord subsequently requires security confirmation, a new-device authorization, or password reset, losing access to that inbox can make changing your email or recovering your account extremely difficult.',
+          '**Ban evasion is prohibited:** Using a temporary email address by itself is not established as a Discord policy violation. However, evading server bans or bypassing platform-level enforcement actions violates [Discord\'s Community Guidelines](https://discord.com/guidelines) (Identity and Authenticity policy). Additionally, using disposable inboxes to get around bans, suspensions, or restrictions set by another service is explicitly prohibited by TempMail Nova\'s [terms of service](/terms).',
+        ],
+        paragraphsAfter: [
+          'If you create a temporary test account for a one-off community event or webhook experiment where you do not mind losing access, that is a personal choice. But for your primary Discord profile, any account with friends and community history, or any account holding active subscriptions like Discord Nitro, always use a permanent personal email address you control long-term.',
+        ],
+      },
+      {
         title: 'Stay within the rules',
         paragraphs: [
           'Do not use temporary addresses to create multiple accounts to get around bans, claim the same promotion repeatedly, or otherwise break a game\'s rules. It risks your accounts and is not allowed by our [terms](/terms).',
@@ -1064,6 +1083,11 @@ export const BLOG_POSTS: BlogPost[] = [
     takeaway: 'Keep temporary addresses for forums and previews. Any account worth recovering needs an email you will still have next year.',
     faqs: [
       { question: 'Can I change my game account email later?', answer: 'Often, but many platforms require a code sent to the current address first. Change it before the temporary inbox expires, or you may not be able to.' },
+      { question: 'Can I use a temp email for Discord?', answer: 'Delivery is not guaranteed, and relying on a disposable address carries recovery risks. Discord requires access to your current email to make changes, and Discord Support cannot update it for you. If your temporary inbox expires and Discord prompts for verification, recovering your account can become very difficult. Never use a temporary inbox for an account you want to keep.' },
+    ],
+    sources: [
+      { label: 'Discord Support: How do I change my email address?', url: 'https://support.discord.com/hc/en-us/articles/211510048-How-do-I-change-my-Email-Address' },
+      { label: 'Discord Community Guidelines', url: 'https://discord.com/guidelines' },
     ],
     related: ['are-temporary-email-addresses-safe', 'temporary-email-vs-permanent-email', 'temporary-email-for-otp'],
   },
@@ -1176,18 +1200,18 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: 'Choose a temporary inbox for',
         list: [
-          'A single verification code or confirmation link.',
-          'A file or discount code you will use straight away.',
-          'Quick tests of your own product\'s emails with test data.',
+          'A single [verification code or confirmation link](/blog/temporary-email-for-otp).',
+          'A file or [one-off discount code](/blog/temporary-email-for-shopping) you will use straight away.',
+          'Quick checks when [testing your own product\'s emails](/blog/temporary-email-for-testing) with test data.',
         ],
       },
       {
         title: 'Choose an alias for',
         list: [
-          'Shops you buy from, where you need order and delivery emails.',
+          'Shops you buy from regularly, where you need ongoing delivery and returns updates.',
           'Newsletters you actually read but may want to stop later.',
-          'Accounts you want to keep, but where you do not want to hand over your main address.',
-          'Public contact addresses you may need to retire.',
+          'Accounts you want to keep, where you need long-term password recovery.',
+          'Public contact addresses you may need to retire. See [protecting your address from web scraping](/blog/web-scraping-email-spam).',
         ],
       },
       {
@@ -1199,7 +1223,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: 'Trust and cost',
         paragraphs: [
-          'An alias service handles all mail to your aliases, so choose one you trust and read its privacy policy. Some mail providers include aliases with paid plans. A temporary inbox needs no account, but the trade-off is that its contents are not private and do not last.',
+          'An alias service handles all mail to your aliases, so choose one you trust and read its privacy policy. Some mail providers include aliases with paid plans. A temporary inbox needs no account, but the trade-off is that its contents are not private and do not last; see our guide on [temporary email safety risks](/blog/are-temporary-email-addresses-safe) for a complete breakdown.',
         ],
       },
     ],
@@ -1291,13 +1315,13 @@ export const BLOG_POSTS: BlogPost[] = [
           'Unsubscribe from lists you no longer read, using your mail app\'s built-in unsubscribe button where available.',
           'Send newsletters to a separate folder or tab and check it on a schedule.',
           'Turn off notifications for everything except people and important senders.',
-          'For future sign-ups, give out a [temporary address](/) for one-off codes and an alias for ongoing accounts. See [protecting your inbox from spam](/blog/protect-inbox-from-spam).',
+          'For future sign-ups, give out a [temporary address](/) for one-off codes and a [forwarding alias](/blog/temporary-email-vs-email-alias) for ongoing accounts. See [protecting your inbox from spam](/blog/protect-inbox-from-spam).',
         ],
       },
       {
         title: 'When urgency is real',
         paragraphs: [
-          'Some emails are genuinely time-sensitive: a verification code, a delivery problem, a security alert you triggered. Keeping promotional mail out of your main inbox makes those easier to notice.',
+          'Some emails are genuinely time-sensitive: a [one-time verification code](/blog/temporary-email-for-otp), a delivery problem, a security alert you triggered. Keeping promotional mail out of your main inbox makes those easier to notice.',
         ],
       },
     ],
