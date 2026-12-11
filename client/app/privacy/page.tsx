@@ -13,14 +13,14 @@ export default function PrivacyPolicyPage() {
       crumb="Privacy policy"
       title="Privacy policy"
       lede="This policy explains what information TempMail Nova handles, why, and for how long. It covers the website at tempmailnova.com and its temporary inboxes."
-      updated="2026-09-30"
+      updated="2026-12-08"
       summary={<ul>
         <li>You do not need an account to use a temporary inbox.</li>
         <li>Mailboxes and their messages expire 24 hours after creation and are then removed by automatic cleanup.</li>
         <li>Temporary inboxes are not password-protected. Anyone who knows an address may be able to read its messages.</li>
         <li>Our servers keep operational logs, including IP addresses, for security and troubleshooting.</li>
         <li>We use Google Analytics to understand how the site is used. We do not send mailbox addresses or message content to it.</li>
-        <li>The site does not currently show advertising.</li>
+        <li>When Google AdSense is enabled on this site, Google and third-party ad vendors may use cookies or similar technologies to serve and measure ads.</li>
       </ul>}
       sections={[
         { id: 'who', title: 'Who we are', body: <>
@@ -48,14 +48,15 @@ export default function PrivacyPolicyPage() {
         { id: 'analytics', title: 'Analytics', body: <>
           <p>On tempmailnova.com we use Google Analytics 4 to measure visits and a small set of product events, such as an address being generated or copied, the inbox being refreshed, a message arriving, or a guide being opened. We do not send email addresses, subjects, message content or message identifiers to Google Analytics.</p>
           <p>For visitors in the European Economic Area, the United Kingdom and Switzerland, analytics cookies are switched off by default using Google Consent Mode, and Google Analytics receives only limited, cookieless measurements. Advertising-related signals are switched off for everyone.</p>
-          <p>Where cookies are used, Google Analytics processes information such as your IP address, device and browser details, and pages viewed. Google describes this in {ext('https://policies.google.com/technologies/partner-sites', 'How Google uses information from sites or apps that use its services')} and {ext('https://support.google.com/analytics/answer/11397207', 'Google Analytics cookie usage')}. You can block analytics with browser settings, content blockers, or the {ext('https://tools.google.com/dlpage/gaoptout', 'Google Analytics opt-out add-on')}.</p>
+          <p>Where cookies are used, Google Analytics processes information such as device and browser details and pages viewed. Google Analytics 4 may use an IP address at collection time to derive approximate location (such as city and country), but Google Analytics does not log or store IP addresses. Google describes this in {ext('https://support.google.com/analytics/answer/12017362', 'EU-focused data and privacy (Google Analytics)')}, {ext('https://policies.google.com/technologies/partner-sites', 'How Google uses information from sites or apps that use its services')} and {ext('https://support.google.com/analytics/answer/11397207', 'Google Analytics cookie usage')}. You can block analytics with browser settings, content blockers, or the {ext('https://tools.google.com/dlpage/gaoptout', 'Google Analytics opt-out add-on')}.</p>
         </> },
         { id: 'contact-form', title: 'Contact form and emails to us', body: <>
           <p>If you use the contact form, the name, email address, subject and message you enter are sent to our support inbox through EmailJS, a third-party form delivery service. See the {ext('https://www.emailjs.com/legal/privacy-policy/', 'EmailJS privacy policy')}. If you email us directly, we receive the message in our email account.</p>
           <p>We use this information only to reply and to deal with your request, and keep it as long as needed for that and for our records.</p>
         </> },
         { id: 'advertising', title: 'Advertising', body: <>
-          <p>TempMail Nova does not currently display advertising or use advertising cookies. If we introduce advertising, we will update this policy and the cookie policy before ads appear, including any choices or consent required where you live.</p>
+          <p>When Google AdSense is enabled on tempmailnova.com, third-party vendors, including Google, may use cookies, web beacons, IP addresses, or similar technologies to serve ads based on a user&apos;s prior visits to this website or other websites, and to measure ad performance. Google&apos;s use of advertising cookies enables it and its partners to serve ads to visitors based on their visits to this site and/or other sites on the Internet.</p>
+          <p>Where advertising is active, you can opt out of personalized advertising by visiting {ext('https://www.google.com/settings/ads', 'Google Ads Settings')}, or by visiting {ext('https://www.aboutads.info', 'aboutads.info')} to opt out of a third-party vendor&apos;s use of cookies for personalized advertising. You can also learn more in {ext('https://policies.google.com/technologies/partner-sites', 'How Google uses information from sites or apps that use its services')}. Currently, advertising is not active on this site and advertising-related Consent Mode signals are set to denied; if Google AdSense is enabled, a Google-certified Consent Management Platform (CMP) will be required to collect consent from visitors in the EEA, the UK and Switzerland before personalized ads are served.</p>
         </> },
         { id: 'sharing', title: 'When information is shared', body: <>
           <p>We do not sell personal information. We share information only with service providers that help run the site (such as hosting, analytics and form delivery), when required by law, or when necessary to investigate abuse or protect the service and its users.</p>

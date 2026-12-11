@@ -13,11 +13,11 @@ export default function CookiePolicyPage() {
       crumb="Cookie policy"
       title="Cookie policy"
       lede="Which cookies and browser storage TempMail Nova uses, and how you can control them."
-      updated="2026-09-30"
+      updated="2026-12-08"
       summary={<ul>
         <li>Our own features use your browser&apos;s local storage, not cookies.</li>
         <li>Google Analytics sets cookies on tempmailnova.com to measure how the site is used, except for visitors in the EEA, UK and Switzerland, where they are off by default.</li>
-        <li>We do not currently use advertising cookies.</li>
+        <li>When Google AdSense is enabled, Google and third-party vendors may use advertising cookies or similar technologies to serve and measure ads.</li>
       </ul>}
       sections={[
         { id: 'what', title: 'Cookies and local storage', body: <>
@@ -42,7 +42,8 @@ export default function CookiePolicyPage() {
           <p>For visitors in the European Economic Area, the United Kingdom and Switzerland, these cookies are not set by default: Google Consent Mode keeps analytics storage off, and only limited cookieless measurements are sent.</p>
         </> },
         { id: 'ads', title: 'Advertising cookies', body: <>
-          <p>We do not currently show ads or use advertising cookies. If that changes, we will update this page and the <Link href="/privacy">privacy policy</Link> before ads appear.</p>
+          <p>When Google AdSense is enabled on tempmailnova.com, third-party vendors, including Google, may use cookies, web beacons, IP addresses, or similar technologies to serve ads based on your prior visits to this website or other websites. Google&apos;s use of advertising cookies enables it and its partners to serve ads based on your visits to this site and/or other sites on the Internet.</p>
+          <p>You can opt out of personalized advertising by visiting {ext('https://www.google.com/settings/ads', 'Google Ads Settings')}, or opt out of a third-party vendor&apos;s use of cookies for personalized advertising by visiting {ext('https://www.aboutads.info', 'aboutads.info')}. For more details, see {ext('https://policies.google.com/technologies/partner-sites', 'How Google uses information from sites or apps that use its services')}. Currently, advertising is not active on this site and advertising-related Consent Mode signals are set to denied; if Google AdSense is enabled, a Google-certified Consent Management Platform (CMP) will be used to manage consent for visitors in the EEA, the UK and Switzerland.</p>
         </> },
         { id: 'control', title: 'Controlling cookies and storage', body: <>
           <ul>

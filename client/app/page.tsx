@@ -1,4 +1,5 @@
 import Hero from '../components/landing/Hero';
+import ServiceNotice from '../components/landing/ServiceNotice';
 import GeneratorCard from '../components/inbox/GeneratorCard';
 import InboxSection from '../components/inbox/InboxSection';
 import LandingDetails from '../components/landing/LandingDetails';
@@ -14,6 +15,7 @@ export default function HomePage() {
   return (
     <div className="nova-landing">
       <WebApplicationJsonLd />
+      <ServiceNotice />
       <section className="nova-hero" aria-labelledby="hero-heading">
         <div className="nova-container">
           <Hero />
